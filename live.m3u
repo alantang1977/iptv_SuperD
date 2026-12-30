@@ -1,12 +1,12 @@
 #EXTM3U
 #EXTINF:-1 group-title="广东频道",广州综合
-http://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=c8dbe86d6f86eb1a21999ab479fd5667&txTime=18d3c4690e8
-#EXTINF:-1 group-title="广东频道",广州综合
 https://tencentplaybusiness.gztv.com/live/zonghes.m3u8
+#EXTINF:-1 group-title="广东频道",广州综合
+https://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=439b0fd2cf766b363c93a59cbcbe1370&txTime=18d00acf488
 #EXTINF:-1 group-title="广东频道",广州综合
 https://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=f0147ae6453a80f5989f382368b72aad&txTime=18d00acf487
 #EXTINF:-1 group-title="广东频道",广州综合
-https://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=439b0fd2cf766b363c93a59cbcbe1370&txTime=18d00acf488
+http://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=c8dbe86d6f86eb1a21999ab479fd5667&txTime=18d3c4690e8
 #EXTINF:-1 group-title="广东频道",广州综合
 http://8.138.7.223/so/tool/live/20261205081917_00003.m3u8
 #EXTINF:-1 group-title="广东频道",广州综合
@@ -70,11 +70,11 @@ http://www.namewee.xyz/gudou.php?id=1454
 #EXTINF:-1 group-title="广东频道",广东新闻
 http://8.217.90.28:9999/触电.php?id=gdxw
 #EXTINF:-1 group-title="广东频道",广东卫视
-rtp://239.3.1.27:2000
-#EXTINF:-1 group-title="广东频道",广东卫视
 https://txmov2.a.kwimgs.com/upic/2023/01/26/09/BMjAyMzAxMjYwOTE3NDVfNzM5MzQzNzIyXzk0NjI1OTUwNTA3XzBfMw==_b_B81ddda927d33445d544befd008e60109.mp4
 #EXTINF:-1 group-title="广东频道",广东卫视
 http://222.169.85.8:9901/tsfile/live/0125_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="广东频道",广东卫视
+rtp://239.3.1.27:2000
 #EXTINF:-1 group-title="广东频道",广东卫视
 http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226961/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7E2MGyx659D_aaDPP0qt3NgA%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND
 #EXTINF:-1 group-title="广东频道",广东卫视
@@ -98,14 +98,6 @@ http://kkk.888.3116598.xyz/api.php?n=tttt&id=2fFegu&tk=FgM0vQMejxvG
 #EXTINF:-1 group-title="广东频道",广东卫视
 http://kkk.888.3116598.xyz/api.php?n=tttt&id=cxpWx5&tk=FgM0vQMejxvG
 #EXTINF:-1 group-title="广东频道",广东卫视
-http://106.52.196.79/TV/mui.php?id=gdws
-#EXTINF:-1 group-title="广东频道",广东卫视
-http://39.134.67.108/PLTV/88888888/224/3221225966/1.m3u8
-#EXTINF:-1 group-title="广东频道",广东卫视
-http://ott.mobaibox.com/PLTV/1/224/3221227476/index.m3u8
-#EXTINF:-1 group-title="广东频道",广东卫视
-http://[2409:8087:2001:20:2800:0:df6e:eb03]/wh7f454c46tw2917484419_-1632335828/ott.mobaibox.com/PLTV/3/224/3221227476/index.m3u8?icpid=3&RTS=1668597711&from=40&popid=40&hms_devid=2039&prioritypopid=40&vqe=3
-#EXTINF:-1 group-title="广东频道",广东卫视
 http://8.134.101.151/guangdong
 #EXTINF:-1 group-title="广东频道",广东卫视
 http://8.138.7.223/so/tool/live/20261201111421_00001.m3u8
@@ -113,6 +105,14 @@ http://8.138.7.223/so/tool/live/20261201111421_00001.m3u8
 http://bobohome.ignorelist.com:20247/migu?id=608831231
 #EXTINF:-1 group-title="广东频道",广东卫视
 http://120.76.248.139/live/bfgd/4200000092.m3u8
+#EXTINF:-1 group-title="广东频道",广东卫视
+http://106.52.196.79/TV/mui.php?id=gdws
+#EXTINF:-1 group-title="广东频道",广东卫视
+http://39.134.67.108/PLTV/88888888/224/3221225966/1.m3u8
+#EXTINF:-1 group-title="广东频道",广东卫视
+http://ott.mobaibox.com/PLTV/1/224/3221227476/index.m3u8
+#EXTINF:-1 group-title="广东频道",广东卫视
+http://[2409:8087:2001:20:2800:0:df6e:eb03]/wh7f454c46tw2917484419_-1632335828/ott.mobaibox.com/PLTV/3/224/3221227476/index.m3u8?icpid=3&RTS=1668597711&from=40&popid=40&hms_devid=2039&prioritypopid=40&vqe=3
 #EXTINF:-1 group-title="广东频道",广东卫视
 http://222.86.13.51:9999/rtp/235.254.196.204:1088
 #EXTINF:-1 group-title="广东频道",广东卫视
@@ -266,6 +266,8 @@ http://php.jdshipin.com:8880/fstv.php?id=fszh
 #EXTINF:-1 group-title="广东频道",佛山综合
 http://www.namewee.xyz/gudou.php?id=foshanzongheHD_4500
 #EXTINF:-1 group-title="广东频道",深圳卫视
+http://gmxw.7766.org:808/hls/45/index.m3u8
+#EXTINF:-1 group-title="广东频道",深圳卫视
 rtp://239.3.1.28:2000
 #EXTINF:-1 group-title="广东频道",深圳卫视
 http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226959/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7EGrVNEZREjuNVKiTJo2mtwg%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND
@@ -288,6 +290,10 @@ http://kkk.888.3116598.xyz/api.php?n=tttt&id=ncZXax&tk=FgM0vQMejxvG
 #EXTINF:-1 group-title="广东频道",深圳卫视
 http://kkk.888.3116598.xyz/api.php?n=tttt&id=PBqrPY&tk=FgM0vQMejxvG
 #EXTINF:-1 group-title="广东频道",深圳卫视
+http://8.134.101.151/shenzhen
+#EXTINF:-1 group-title="广东频道",深圳卫视
+http://8.138.7.223/so/tool/live/20261201111421_00002.m3u8
+#EXTINF:-1 group-title="广东频道",深圳卫视
 http://39.134.67.108/PLTV/88888888/224/3221225943/1.m3u8
 #EXTINF:-1 group-title="广东频道",深圳卫视
 https://livepull-tcyzb.sztv.com.cn/live/szweishi01.m3u8
@@ -295,10 +301,6 @@ https://livepull-tcyzb.sztv.com.cn/live/szweishi01.m3u8
 http://ott.mobaibox.com/PLTV/3/224/3221227555/index.m3u8
 #EXTINF:-1 group-title="广东频道",深圳卫视
 http://[2409:8087:2001:20:2800:0:df6e:eb11]/wh7f454c46tw3025923625_628894334/ott.mobaibox.com/PLTV/3/224/3221227555/index.m3u8?icpid=3&RTS=1668597820&from=40&popid=40&hms_devid=2110&prioritypopid=40&vqe=3
-#EXTINF:-1 group-title="广东频道",深圳卫视
-http://8.134.101.151/shenzhen
-#EXTINF:-1 group-title="广东频道",深圳卫视
-http://8.138.7.223/so/tool/live/20261201111421_00002.m3u8
 #EXTINF:-1 group-title="广东频道",深圳卫视
 http://222.86.13.51:9999/rtp/235.254.198.71:1560
 #EXTINF:-1 group-title="广东频道",深圳卫视
@@ -482,6 +484,18 @@ http://kkk.888.3116598.xyz/api.php?n=tttt&id=PldLrS&tk=FgM0vQMejxvG
 #EXTINF:-1 group-title="央视频道",CCTV1
 http://kkk.888.3116598.xyz/api.php?n=tttt&id=M8UbAJ&tk=FgM0vQMejxvG
 #EXTINF:-1 group-title="央视频道",CCTV1
+http://8.134.101.151/cctvnews.php?id=cctv1
+#EXTINF:-1 group-title="央视频道",CCTV1
+http://8.134.101.151/cctv1
+#EXTINF:-1 group-title="央视频道",CCTV1
+http://8.138.7.223/so/tool/live/20261201111516_00001.m3u8
+#EXTINF:-1 group-title="央视频道",CCTV1
+http://8.138.7.223/so/tool/live/20261104220500_00002.m3u8
+#EXTINF:-1 group-title="央视频道",CCTV1
+http://bobohome.ignorelist.com:20247/migu?id=608807420
+#EXTINF:-1 group-title="央视频道",CCTV1
+http://120.76.248.139/live/bfgd/4200000488.m3u8
+#EXTINF:-1 group-title="央视频道",CCTV1
 http://112.46.105.20:8009/hls/501/index.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV1
 https://piccpndali.v.myalicdn.com/audio/cctv1_2.m3u8
@@ -505,18 +519,6 @@ http://39.134.67.148/PLTV/88888888/224/3221225816/1.m3u8
 http://ott.mobaibox.com/PLTV/4/224/3221228581/index.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV1
 http://[2409:8087:2001:20:2800:0:df6e:eb07]/wh7f454c46tw3252572940_-481357165/ott.mobaibox.com/PLTV/3/224/3221227467/index.m3u8?icpid=3&RTS=1668593752&from=40&ocs=2_2409:8087:2001:20:2800:0:df6e:eb0a_80&popid=40&hms_devid=2036&prioritypopid=40&vqe=3
-#EXTINF:-1 group-title="央视频道",CCTV1
-http://8.134.101.151/cctvnews.php?id=cctv1
-#EXTINF:-1 group-title="央视频道",CCTV1
-http://8.134.101.151/cctv1
-#EXTINF:-1 group-title="央视频道",CCTV1
-http://8.138.7.223/so/tool/live/20261201111516_00001.m3u8
-#EXTINF:-1 group-title="央视频道",CCTV1
-http://8.138.7.223/so/tool/live/20261104220500_00002.m3u8
-#EXTINF:-1 group-title="央视频道",CCTV1
-http://bobohome.ignorelist.com:20247/migu?id=608807420
-#EXTINF:-1 group-title="央视频道",CCTV1
-http://120.76.248.139/live/bfgd/4200000488.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV1
 http://222.86.13.51:9999/rtp/235.254.198.51:1480
 #EXTINF:-1 group-title="央视频道",CCTV1
@@ -660,29 +662,7 @@ http://kkk.888.3116598.xyz/api.php?n=tttt&id=uO3YKJ&tk=FgM0vQMejxvG
 #EXTINF:-1 group-title="央视频道",CCTV2
 http://kkk.888.3116598.xyz/api.php?n=tttt&id=qaUykc&tk=FgM0vQMejxvG
 #EXTINF:-1 group-title="央视频道",CCTV2
-http://59.188.94.126:35455/bptv/10000100000000050000000003407051.m3u8
-#EXTINF:-1 group-title="央视频道",CCTV2
-http://58.57.40.22:9901/tsfile/live/1001_1.m3u8
-#EXTINF:-1 group-title="央视频道",CCTV2
-http://112.46.105.20:8009/hls/502/index.m3u8
-#EXTINF:-1 group-title="央视频道",CCTV2
 http://120.76.248.139/live/bfgd/4200000061.m3u8
-#EXTINF:-1 group-title="央视频道",CCTV2
-http://1b6467f415.iok.la:9931/tsfile/live/1021_1.m3u8
-#EXTINF:-1 group-title="央视频道",CCTV2
-http://106.52.196.79/TV/mui.php?id=cctv2
-#EXTINF:-1 group-title="央视频道",CCTV2
-http://39.135.133.177/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225588/index.m3u8
-#EXTINF:-1 group-title="央视频道",CCTV2
-http://39.134.67.108/PLTV/88888888/224/3221225599/1.m3u8
-#EXTINF:-1 group-title="央视频道",CCTV2
-http://39.134.67.148/ottrrs.hl.chinamobile.com/hlj/yd/0/3221225588/.m3u8
-#EXTINF:-1 group-title="央视频道",CCTV2
-http://39.134.67.148/PLTV/88888888/224/3221225599/1.m3u8
-#EXTINF:-1 group-title="央视频道",CCTV2
-http://ott.mobaibox.com/PLTV/3/224/3221228094/index.m3u8
-#EXTINF:-1 group-title="央视频道",CCTV2
-http://[2409:8087:2001:20:2800:0:df6e:eb12]/wh7f454c46tw3589111099_-1793408755/ott.mobaibox.com/PLTV/3/224/3221227543/index.m3u8?icpid=3&RTS=1668594088&from=40&popid=40&hms_devid=2112&prioritypopid=40&vqe=3
 #EXTINF:-1 group-title="央视频道",CCTV2
 http://8.134.101.151/cctvnews.php?id=cctv2
 #EXTINF:-1 group-title="央视频道",CCTV2
@@ -699,6 +679,28 @@ http://8.138.7.223/so/tool/live/20261107125831_00015.m3u8
 http://8.138.7.223/so/tool/live/20261104220500_00003.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV2
 http://bobohome.ignorelist.com:20247/migu?id=631780532
+#EXTINF:-1 group-title="央视频道",CCTV2
+http://59.188.94.126:35455/bptv/10000100000000050000000003407051.m3u8
+#EXTINF:-1 group-title="央视频道",CCTV2
+http://58.57.40.22:9901/tsfile/live/1001_1.m3u8
+#EXTINF:-1 group-title="央视频道",CCTV2
+http://112.46.105.20:8009/hls/502/index.m3u8
+#EXTINF:-1 group-title="央视频道",CCTV2
+http://1b6467f415.iok.la:9931/tsfile/live/1021_1.m3u8
+#EXTINF:-1 group-title="央视频道",CCTV2
+http://106.52.196.79/TV/mui.php?id=cctv2
+#EXTINF:-1 group-title="央视频道",CCTV2
+http://39.135.133.177/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225588/index.m3u8
+#EXTINF:-1 group-title="央视频道",CCTV2
+http://39.134.67.108/PLTV/88888888/224/3221225599/1.m3u8
+#EXTINF:-1 group-title="央视频道",CCTV2
+http://39.134.67.148/ottrrs.hl.chinamobile.com/hlj/yd/0/3221225588/.m3u8
+#EXTINF:-1 group-title="央视频道",CCTV2
+http://39.134.67.148/PLTV/88888888/224/3221225599/1.m3u8
+#EXTINF:-1 group-title="央视频道",CCTV2
+http://ott.mobaibox.com/PLTV/3/224/3221228094/index.m3u8
+#EXTINF:-1 group-title="央视频道",CCTV2
+http://[2409:8087:2001:20:2800:0:df6e:eb12]/wh7f454c46tw3589111099_-1793408755/ott.mobaibox.com/PLTV/3/224/3221227543/index.m3u8?icpid=3&RTS=1668594088&from=40&popid=40&hms_devid=2112&prioritypopid=40&vqe=3
 #EXTINF:-1 group-title="央视频道",CCTV2
 http://222.86.13.51:9999/rtp/235.254.198.52:1484
 #EXTINF:-1 group-title="央视频道",CCTV2
@@ -754,9 +756,9 @@ http://39.134.24.162/dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226224/inde
 #EXTINF:-1 group-title="央视频道",CCTV3
 http://74.91.26.218:82/live/cctv3hd.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV3
-rtp://239.3.1.172:8001
-#EXTINF:-1 group-title="央视频道",CCTV3
 http://222.169.85.8:9901/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="央视频道",CCTV3
+rtp://239.3.1.172:8001
 #EXTINF:-1 group-title="央视频道",CCTV3
 http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226471/1.m3u8?
 #EXTINF:-1 group-title="央视频道",CCTV3
@@ -802,13 +804,27 @@ http://kkk.888.3116598.xyz/api.php?n=tttt&id=rt36k7&tk=FgM0vQMejxvG
 #EXTINF:-1 group-title="央视频道",CCTV3
 http://kkk.888.3116598.xyz/api.php?n=tttt&id=fxi4hL&tk=FgM0vQMejxvG
 #EXTINF:-1 group-title="央视频道",CCTV3
+http://120.76.248.139/live/bfgd/4200000062.m3u8
+#EXTINF:-1 group-title="央视频道",CCTV3
+http://8.134.101.151/cctv3
+#EXTINF:-1 group-title="央视频道",CCTV3
+http://8.134.101.151/cctv3-n
+#EXTINF:-1 group-title="央视频道",CCTV3
+http://8.134.101.151/cctv3-1
+#EXTINF:-1 group-title="央视频道",CCTV3
+http://8.138.7.223/so/tool/live/20261201173552_00001.m3u8
+#EXTINF:-1 group-title="央视频道",CCTV3
+http://8.138.7.223/so/tool/live/20261201111447_00001.m3u8
+#EXTINF:-1 group-title="央视频道",CCTV3
+http://8.138.7.223/so/tool/live/20261107125831_00016.m3u8
+#EXTINF:-1 group-title="央视频道",CCTV3
+http://bobohome.ignorelist.com:20247/migu?id=624878271
+#EXTINF:-1 group-title="央视频道",CCTV3
 http://59.188.94.126:35455/bptv/10000100000000050000000003870746.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV3
 http://58.57.40.22:9901/tsfile/live/1002_1.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV3
 http://112.46.105.20:8009/hls/3/index.m3u8
-#EXTINF:-1 group-title="央视频道",CCTV3
-http://120.76.248.139/live/bfgd/4200000062.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV3
 http://1b6467f415.iok.la:9931/tsfile/live/1022_1.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV3
@@ -827,20 +843,6 @@ http://ott.mobaibox.com/PLTV/3/224/3221228499/index.m3u8
 http://[2409:8087:2001:20:2800:0:df6e:eb18]/wh7f454c46tw3746132328_-1754088424/ott.mobaibox.com/PLTV/3/224/3221228126/index.m3u8?icpid=3&RTS=1668594245&from=40&popid=40&hms_devid=2113&prioritypopid=40&vqe=3
 #EXTINF:-1 group-title="央视频道",CCTV3
 http://[2409:8087:2001:20:2800:0:df6e:eb20]/ott.mobaibox.com/PLTV/4/224/3221228499/index.m3u8
-#EXTINF:-1 group-title="央视频道",CCTV3
-http://8.134.101.151/cctv3
-#EXTINF:-1 group-title="央视频道",CCTV3
-http://8.134.101.151/cctv3-n
-#EXTINF:-1 group-title="央视频道",CCTV3
-http://8.134.101.151/cctv3-1
-#EXTINF:-1 group-title="央视频道",CCTV3
-http://8.138.7.223/so/tool/live/20261201173552_00001.m3u8
-#EXTINF:-1 group-title="央视频道",CCTV3
-http://8.138.7.223/so/tool/live/20261201111447_00001.m3u8
-#EXTINF:-1 group-title="央视频道",CCTV3
-http://8.138.7.223/so/tool/live/20261107125831_00016.m3u8
-#EXTINF:-1 group-title="央视频道",CCTV3
-http://bobohome.ignorelist.com:20247/migu?id=624878271
 #EXTINF:-1 group-title="央视频道",CCTV3
 http://222.86.13.51:9999/rtp/235.254.198.53:1488
 #EXTINF:-1 group-title="央视频道",CCTV3
@@ -896,17 +898,17 @@ http://116.23.176.91:88/hls/3/index.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV3
 http://live.aishang.ctlcdn.com/00000110240245_1/playlist.m3u8?CONTENTID=00000110240245_1&AUTHINFO=FABqh274XDn8fkurD5614t%2B1RvYajgx%2Ba3PxUJe1SMO4OjrtFitM6ZQbSJEFffaD35hOAhZdTXOrK0W8QvBRom%2BXaXZYzB%2FQfYjeYzGgKhP%2Fdo%2BXpr4quVxlkA%2BubKvbU1XwJFRgrbX%2BnTs60JauQUrav8kLj%2FPH8LxkDFpzvkq75UfeY%2FVNDZygRZLw4j%2BXtwhj%2FIuXf1hJAU0X%2BheT7g%3D%3D&USERTOKEN=eHKuwve%2F35NVIR5qsO5XsuB0O2BhR0KR
 #EXTINF:-1 group-title="央视频道",CCTV4
-rtp://239.3.1.105:8092
-#EXTINF:-1 group-title="央视频道",CCTV4
-rtp://239.3.1.213:4220
-#EXTINF:-1 group-title="央视频道",CCTV4
-rtp://239.3.1.214:4220
-#EXTINF:-1 group-title="央视频道",CCTV4
 https://h5cul1yar48um3t.wcetv.com/hls/cctv4.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV4
 http://74.91.26.218:82/live/cctv4hd.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV4
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cctv_4/live.livx/playlist.m3u8
+#EXTINF:-1 group-title="央视频道",CCTV4
+rtp://239.3.1.105:8092
+#EXTINF:-1 group-title="央视频道",CCTV4
+rtp://239.3.1.213:4220
+#EXTINF:-1 group-title="央视频道",CCTV4
+rtp://239.3.1.214:4220
 #EXTINF:-1 group-title="央视频道",CCTV4
 http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226335/1.m3u8?
 #EXTINF:-1 group-title="央视频道",CCTV4
@@ -966,9 +968,31 @@ http://kkk.888.3116598.xyz/api.php?n=tttt&id=b0DLyC&tk=FgM0vQMejxvG
 #EXTINF:-1 group-title="央视频道",CCTV4
 http://kkk.888.3116598.xyz/api.php?n=tttt&id=m9nAWA&tk=FgM0vQMejxvG
 #EXTINF:-1 group-title="央视频道",CCTV4
-http://112.46.105.20:8009/hls/4/index.m3u8
-#EXTINF:-1 group-title="央视频道",CCTV4
 http://120.76.248.139/live/bfgd/4200000063.m3u8
+#EXTINF:-1 group-title="央视频道",CCTV4
+http://8.134.101.151/cctvnews.php?id=cctv4
+#EXTINF:-1 group-title="央视频道",CCTV4
+http://8.134.101.151/cctv4
+#EXTINF:-1 group-title="央视频道",CCTV4
+http://8.134.101.151/cctv4-m
+#EXTINF:-1 group-title="央视频道",CCTV4
+http://8.134.101.151/cctv4o
+#EXTINF:-1 group-title="央视频道",CCTV4
+http://8.134.101.151/cctv4m
+#EXTINF:-1 group-title="央视频道",CCTV4
+http://8.134.101.151/cctv4-n
+#EXTINF:-1 group-title="央视频道",CCTV4
+http://8.138.7.223/so/tool/live/20261201111447_00002.m3u8
+#EXTINF:-1 group-title="央视频道",CCTV4
+http://8.138.7.223/so/tool/live/20261107125831_00017.m3u8
+#EXTINF:-1 group-title="央视频道",CCTV4
+http://bobohome.ignorelist.com:20247/migu?id=631780421
+#EXTINF:-1 group-title="央视频道",CCTV4
+http://bobohome.ignorelist.com:20247/migu?id=608807419
+#EXTINF:-1 group-title="央视频道",CCTV4
+http://bobohome.ignorelist.com:20247/migu?id=608807416
+#EXTINF:-1 group-title="央视频道",CCTV4
+http://112.46.105.20:8009/hls/4/index.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV4
 http://60.29.124.66:6080/hls/15/index.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV4
@@ -993,28 +1017,6 @@ http://39.134.67.148/PLTV/88888888/224/3221226092/1.m3u8
 http://ott.mobaibox.com/PLTV/3/224/3221228091/index.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV4
 http://[2409:8087:2001:20:2800:0:df6e:eb12]/wh7f454c46tw3772680253_-1555628407/ott.mobaibox.com/PLTV/3/224/3221227549/index.m3u8?icpid=3&RTS=1668594272&from=40&popid=40&hms_devid=2112&prioritypopid=40&vqe=3
-#EXTINF:-1 group-title="央视频道",CCTV4
-http://8.134.101.151/cctvnews.php?id=cctv4
-#EXTINF:-1 group-title="央视频道",CCTV4
-http://8.134.101.151/cctv4
-#EXTINF:-1 group-title="央视频道",CCTV4
-http://8.134.101.151/cctv4-m
-#EXTINF:-1 group-title="央视频道",CCTV4
-http://8.134.101.151/cctv4o
-#EXTINF:-1 group-title="央视频道",CCTV4
-http://8.134.101.151/cctv4m
-#EXTINF:-1 group-title="央视频道",CCTV4
-http://8.134.101.151/cctv4-n
-#EXTINF:-1 group-title="央视频道",CCTV4
-http://8.138.7.223/so/tool/live/20261201111447_00002.m3u8
-#EXTINF:-1 group-title="央视频道",CCTV4
-http://8.138.7.223/so/tool/live/20261107125831_00017.m3u8
-#EXTINF:-1 group-title="央视频道",CCTV4
-http://bobohome.ignorelist.com:20247/migu?id=631780421
-#EXTINF:-1 group-title="央视频道",CCTV4
-http://bobohome.ignorelist.com:20247/migu?id=608807419
-#EXTINF:-1 group-title="央视频道",CCTV4
-http://bobohome.ignorelist.com:20247/migu?id=608807416
 #EXTINF:-1 group-title="央视频道",CCTV4
 http://222.86.13.51:9999/rtp/235.254.198.183:7980
 #EXTINF:-1 group-title="央视频道",CCTV4
@@ -1074,8 +1076,6 @@ http://39.134.24.162/dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226191/inde
 #EXTINF:-1 group-title="央视频道",CCTV5
 rtp://239.3.1.173:8001
 #EXTINF:-1 group-title="央视频道",CCTV5
-http://gmxw.7766.org:808/hls/93/index.m3u8
-#EXTINF:-1 group-title="央视频道",CCTV5
 http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226469/1.m3u8?
 #EXTINF:-1 group-title="央视频道",CCTV5
 http://[2409:8087:1a01:df::4077]/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226019/index.m3u8
@@ -1128,6 +1128,20 @@ http://kkk.888.3116598.xyz/api.php?n=tttt&id=zMqirA&tk=FgM0vQMejxvG
 #EXTINF:-1 group-title="央视频道",CCTV5
 http://kkk.888.3116598.xyz/api.php?n=tttt&id=un8Qbv&tk=FgM0vQMejxvG
 #EXTINF:-1 group-title="央视频道",CCTV5
+http://8.134.101.151/cctv5
+#EXTINF:-1 group-title="央视频道",CCTV5
+http://8.134.101.151/cctv5-m
+#EXTINF:-1 group-title="央视频道",CCTV5
+http://8.134.101.151/cctv5-n
+#EXTINF:-1 group-title="央视频道",CCTV5
+http://8.138.7.223/so/tool/live/20261201111447_00003.m3u8
+#EXTINF:-1 group-title="央视频道",CCTV5
+http://8.138.7.223/so/tool/live/20261107125831_00018.m3u8
+#EXTINF:-1 group-title="央视频道",CCTV5
+http://bobohome.ignorelist.com:20247/migu?id=641886683
+#EXTINF:-1 group-title="央视频道",CCTV5
+http://120.76.248.139/live/bfgd/4200000064.m3u8
+#EXTINF:-1 group-title="央视频道",CCTV5
 http://58.57.40.22:9901/tsfile/live/1004_1.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV5
 http://112.46.105.20:8009/hls/503/index.m3u8
@@ -1153,20 +1167,6 @@ http://ott.mobaibox.com/PLTV/3/224/3221228502/index.m3u8
 http://[2409:8087:2001:20:2800:0:df6e:eb15]/wh7f454c46tw3847208563_882248521/ott.mobaibox.com/PLTV/3/224/3221228179/index.m3u8?icpid=3&RTS=1668594346&from=40&popid=40&hms_devid=2115&prioritypopid=40&vqe=3
 #EXTINF:-1 group-title="央视频道",CCTV5
 http://[2409:8087:2001:20:2800:0:df6e:eb22]/ott.mobaibox.com/PLTV/4/224/3221228502/index.m3u8
-#EXTINF:-1 group-title="央视频道",CCTV5
-http://8.134.101.151/cctv5
-#EXTINF:-1 group-title="央视频道",CCTV5
-http://8.134.101.151/cctv5-m
-#EXTINF:-1 group-title="央视频道",CCTV5
-http://8.134.101.151/cctv5-n
-#EXTINF:-1 group-title="央视频道",CCTV5
-http://8.138.7.223/so/tool/live/20261201111447_00003.m3u8
-#EXTINF:-1 group-title="央视频道",CCTV5
-http://8.138.7.223/so/tool/live/20261107125831_00018.m3u8
-#EXTINF:-1 group-title="央视频道",CCTV5
-http://bobohome.ignorelist.com:20247/migu?id=641886683
-#EXTINF:-1 group-title="央视频道",CCTV5
-http://120.76.248.139/live/bfgd/4200000064.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV5
 http://222.86.13.51:9999/rtp/235.254.198.54:1492
 #EXTINF:-1 group-title="央视频道",CCTV5
@@ -1268,11 +1268,17 @@ http://kkk.888.3116598.xyz/api.php?n=tttt&id=9O5jfh&tk=FgM0vQMejxvG
 #EXTINF:-1 group-title="央视频道",CCTV5+
 http://kkk.888.3116598.xyz/api.php?n=tttt&id=UUAF8s&tk=FgM0vQMejxvG
 #EXTINF:-1 group-title="央视频道",CCTV5+
+http://120.76.248.139/live/bfgd/4200000246.m3u8
+#EXTINF:-1 group-title="央视频道",CCTV5+
+http://8.134.101.151/cctv5p
+#EXTINF:-1 group-title="央视频道",CCTV5+
+http://8.138.7.223/so/tool/live/20261201111447_00004.m3u8
+#EXTINF:-1 group-title="央视频道",CCTV5+
+http://bobohome.ignorelist.com:20247/migu?id=641886773
+#EXTINF:-1 group-title="央视频道",CCTV5+
 http://59.188.94.126:35455/bptv/10000100000000050000000003248330.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV5+
 http://58.57.40.22:9901/tsfile/live/1005_1.m3u8
-#EXTINF:-1 group-title="央视频道",CCTV5+
-http://120.76.248.139/live/bfgd/4200000246.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV5+
 https://piccpndali.v.myalicdn.com/audio/cctv5plus_2.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV5+
@@ -1289,12 +1295,6 @@ http://39.134.67.148/PLTV/88888888/224/3221225507/1.m3u8
 http://ott.mobaibox.com/PLTV/3/224/3221228176/index.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV5+
 http://[2409:8087:2001:20:2800:0:df6e:eb26]/ott.mobaibox.com/PLTV/1/224/3221228277/index.m3u8
-#EXTINF:-1 group-title="央视频道",CCTV5+
-http://8.134.101.151/cctv5p
-#EXTINF:-1 group-title="央视频道",CCTV5+
-http://8.138.7.223/so/tool/live/20261201111447_00004.m3u8
-#EXTINF:-1 group-title="央视频道",CCTV5+
-http://bobohome.ignorelist.com:20247/migu?id=641886773
 #EXTINF:-1 group-title="央视频道",CCTV5+
 http://222.86.13.51:9999/rtp/235.254.198.122:1764
 #EXTINF:-1 group-title="央视频道",CCTV5+
@@ -1388,6 +1388,20 @@ http://kkk.888.3116598.xyz/api.php?n=tttt&id=jDsfYP&tk=FgM0vQMejxvG
 #EXTINF:-1 group-title="央视频道",CCTV6
 http://kkk.888.3116598.xyz/api.php?n=tttt&id=gJZdKc&tk=FgM0vQMejxvG
 #EXTINF:-1 group-title="央视频道",CCTV6
+http://8.134.101.151/cctv6
+#EXTINF:-1 group-title="央视频道",CCTV6
+http://8.134.101.151/cctv6-m
+#EXTINF:-1 group-title="央视频道",CCTV6
+http://8.134.101.151/cctv6-n
+#EXTINF:-1 group-title="央视频道",CCTV6
+http://8.138.7.223/so/tool/live/20261201111447_00005.m3u8
+#EXTINF:-1 group-title="央视频道",CCTV6
+http://8.138.7.223/so/tool/live/20261107125831_00019.m3u8
+#EXTINF:-1 group-title="央视频道",CCTV6
+http://bobohome.ignorelist.com:20247/migu?id=624878396
+#EXTINF:-1 group-title="央视频道",CCTV6
+http://120.76.248.139/live/bfgd/4200000065.m3u8
+#EXTINF:-1 group-title="央视频道",CCTV6
 http://59.188.94.126:35455/bptv/10000100000000050000000003870749.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV6
 http://58.57.40.22:9901/tsfile/live/1006_1.m3u8
@@ -1413,20 +1427,6 @@ http://ott.mobaibox.com/PLTV/3/224/3221228516/index.m3u8
 http://[2409:8087:2001:20:2800:0:df6e:eb13]/wh7f454c46tw3940641123_459833286/ott.mobaibox.com/PLTV/3/224/3221227505/index.m3u8?icpid=3&RTS=1668594440&from=40&popid=40&hms_devid=2112&prioritypopid=40&vqe=3
 #EXTINF:-1 group-title="央视频道",CCTV6
 http://[2409:8087:2001:20:2800:0:df6e:eb22]/ott.mobaibox.com/PLTV/4/224/3221228516/index.m3u8
-#EXTINF:-1 group-title="央视频道",CCTV6
-http://8.134.101.151/cctv6
-#EXTINF:-1 group-title="央视频道",CCTV6
-http://8.134.101.151/cctv6-m
-#EXTINF:-1 group-title="央视频道",CCTV6
-http://8.134.101.151/cctv6-n
-#EXTINF:-1 group-title="央视频道",CCTV6
-http://8.138.7.223/so/tool/live/20261201111447_00005.m3u8
-#EXTINF:-1 group-title="央视频道",CCTV6
-http://8.138.7.223/so/tool/live/20261107125831_00019.m3u8
-#EXTINF:-1 group-title="央视频道",CCTV6
-http://bobohome.ignorelist.com:20247/migu?id=624878396
-#EXTINF:-1 group-title="央视频道",CCTV6
-http://120.76.248.139/live/bfgd/4200000065.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV6
 http://222.86.13.51:9999/rtp/235.254.198.55:1496
 #EXTINF:-1 group-title="央视频道",CCTV6
@@ -1524,13 +1524,27 @@ http://kkk.888.3116598.xyz/api.php?n=tttt&id=Ydh47G&tk=FgM0vQMejxvG
 #EXTINF:-1 group-title="央视频道",CCTV7
 http://kkk.888.3116598.xyz/api.php?n=tttt&id=ZBnhzm&tk=FgM0vQMejxvG
 #EXTINF:-1 group-title="央视频道",CCTV7
+http://120.76.248.139/live/bfgd/4200000127.m3u8
+#EXTINF:-1 group-title="央视频道",CCTV7
+http://8.134.101.151/cctvnews.php?id=cctv7
+#EXTINF:-1 group-title="央视频道",CCTV7
+http://8.134.101.151/cctv7
+#EXTINF:-1 group-title="央视频道",CCTV7
+http://8.134.101.151/cctv7-m
+#EXTINF:-1 group-title="央视频道",CCTV7
+http://8.134.101.151/cctv7-n
+#EXTINF:-1 group-title="央视频道",CCTV7
+http://8.138.7.223/so/tool/live/20261201111447_00006.m3u8
+#EXTINF:-1 group-title="央视频道",CCTV7
+http://8.138.7.223/so/tool/live/20261107125831_00020.m3u8
+#EXTINF:-1 group-title="央视频道",CCTV7
+http://bobohome.ignorelist.com:20247/migu?id=673168121
+#EXTINF:-1 group-title="央视频道",CCTV7
 http://220.164.192.48:50085/tsfile/live/0008_1.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV7
 http://58.57.40.22:9901/tsfile/live/1007_1.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV7
 http://112.46.105.20:8009/hls/504/index.m3u8
-#EXTINF:-1 group-title="央视频道",CCTV7
-http://120.76.248.139/live/bfgd/4200000127.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV7
 https://piccpndali.v.myalicdn.com/audio/cctv7_2.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV7
@@ -1547,20 +1561,6 @@ http://39.134.67.148/PLTV/88888888/224/3221225671/1.m3u8
 http://ott.mobaibox.com/PLTV/3/224/3221227626/index.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV7
 http://[2409:8087:2001:20:2800:0:df6e:eb26]/wh7f454c46tw3984282630_1427246842/ott.mobaibox.com/PLTV/3/224/3221228283/index.m3u8?icpid=3&RTS=1668594483&from=40&popid=40&hms_devid=2293&prioritypopid=40&vqe=3
-#EXTINF:-1 group-title="央视频道",CCTV7
-http://8.134.101.151/cctvnews.php?id=cctv7
-#EXTINF:-1 group-title="央视频道",CCTV7
-http://8.134.101.151/cctv7
-#EXTINF:-1 group-title="央视频道",CCTV7
-http://8.134.101.151/cctv7-m
-#EXTINF:-1 group-title="央视频道",CCTV7
-http://8.134.101.151/cctv7-n
-#EXTINF:-1 group-title="央视频道",CCTV7
-http://8.138.7.223/so/tool/live/20261201111447_00006.m3u8
-#EXTINF:-1 group-title="央视频道",CCTV7
-http://8.138.7.223/so/tool/live/20261107125831_00020.m3u8
-#EXTINF:-1 group-title="央视频道",CCTV7
-http://bobohome.ignorelist.com:20247/migu?id=673168121
 #EXTINF:-1 group-title="央视频道",CCTV7
 http://222.86.13.51:9999/rtp/235.254.198.56:1500
 #EXTINF:-1 group-title="央视频道",CCTV7
@@ -1604,11 +1604,11 @@ http://live.aishang.ctlcdn.com/00000110240248_1/playlist.m3u8?CONTENTID=00000110
 #EXTINF:-1 group-title="央视频道",CCTV8
 http://74.91.26.218:82/live/cctv8hd.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV8
-rtp://239.3.1.175:8001
-#EXTINF:-1 group-title="央视频道",CCTV8
 http://gmxw.7766.org:808/hls/96/index.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV8
 http://124.165.251.82:85/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="央视频道",CCTV8
+rtp://239.3.1.175:8001
 #EXTINF:-1 group-title="央视频道",CCTV8
 http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226485/1.m3u8?
 #EXTINF:-1 group-title="央视频道",CCTV8
@@ -1656,6 +1656,18 @@ http://kkk.888.3116598.xyz/api.php?n=tttt&id=7mjYjo&tk=FgM0vQMejxvG
 #EXTINF:-1 group-title="央视频道",CCTV8
 http://kkk.888.3116598.xyz/api.php?n=tttt&id=c7lPNA&tk=FgM0vQMejxvG
 #EXTINF:-1 group-title="央视频道",CCTV8
+http://8.134.101.151/cctv8
+#EXTINF:-1 group-title="央视频道",CCTV8
+http://8.134.101.151/cctv8-m
+#EXTINF:-1 group-title="央视频道",CCTV8
+http://8.134.101.151/cctv8-n
+#EXTINF:-1 group-title="央视频道",CCTV8
+http://8.138.7.223/so/tool/live/20261201111447_00007.m3u8
+#EXTINF:-1 group-title="央视频道",CCTV8
+http://bobohome.ignorelist.com:20247/migu?id=624878356
+#EXTINF:-1 group-title="央视频道",CCTV8
+http://120.76.248.139/live/bfgd/4200000066.m3u8
+#EXTINF:-1 group-title="央视频道",CCTV8
 http://117.169.124.36:6610/ysten-businessmobile/live/cctv-8/1.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV8
 http://58.57.40.22:9901/tsfile/live/1008_1.m3u8
@@ -1681,18 +1693,6 @@ http://ott.mobaibox.com/PLTV/3/224/3221228578/index.m3u8
 http://[2409:8087:2001:20:2800:0:df6e:eb12]/wh7f454c46tw4086984004_1136880123/ott.mobaibox.com/PLTV/3/224/3221227473/index.m3u8?icpid=3&RTS=1668594586&from=40&popid=40&hms_devid=2112&prioritypopid=40&vqe=3
 #EXTINF:-1 group-title="央视频道",CCTV8
 http://[2409:8087:2001:20:2800:0:df6e:eb26]/ott.mobaibox.com/PLTV/4/224/3221228578/index.m3u8
-#EXTINF:-1 group-title="央视频道",CCTV8
-http://8.134.101.151/cctv8
-#EXTINF:-1 group-title="央视频道",CCTV8
-http://8.134.101.151/cctv8-m
-#EXTINF:-1 group-title="央视频道",CCTV8
-http://8.134.101.151/cctv8-n
-#EXTINF:-1 group-title="央视频道",CCTV8
-http://8.138.7.223/so/tool/live/20261201111447_00007.m3u8
-#EXTINF:-1 group-title="央视频道",CCTV8
-http://bobohome.ignorelist.com:20247/migu?id=624878356
-#EXTINF:-1 group-title="央视频道",CCTV8
-http://120.76.248.139/live/bfgd/4200000066.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV8
 http://222.86.13.51:9999/rtp/235.254.198.57:1504
 #EXTINF:-1 group-title="央视频道",CCTV8
@@ -1796,29 +1796,7 @@ http://kkk.888.3116598.xyz/api.php?n=tttt&id=WVQx9q&tk=FgM0vQMejxvG
 #EXTINF:-1 group-title="央视频道",CCTV9
 http://kkk.888.3116598.xyz/api.php?n=tttt&id=UZcVHL&tk=FgM0vQMejxvG
 #EXTINF:-1 group-title="央视频道",CCTV9
-http://59.188.94.126:35455/bptv/10000100000000050000000003870752.m3u8
-#EXTINF:-1 group-title="央视频道",CCTV9
-http://59.188.94.126:35455/bptv/10000100000000050000000005002664.m3u8
-#EXTINF:-1 group-title="央视频道",CCTV9
-http://58.57.40.22:9901/tsfile/live/1009_1.m3u8
-#EXTINF:-1 group-title="央视频道",CCTV9
-http://112.46.105.20:8009/hls/509/index.m3u8
-#EXTINF:-1 group-title="央视频道",CCTV9
 http://120.76.248.139/live/bfgd/4200000128.m3u8
-#EXTINF:-1 group-title="央视频道",CCTV9
-http://106.52.196.79/TV/mui.php?id=cctv9
-#EXTINF:-1 group-title="央视频道",CCTV9
-http://39.135.135.38/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225734/index.m3u8
-#EXTINF:-1 group-title="央视频道",CCTV9
-http://39.134.67.108/PLTV/88888888/224/3221225676/1.m3u8
-#EXTINF:-1 group-title="央视频道",CCTV9
-http://39.134.67.148/ottrrs.hl.chinamobile.com/hlj/yd/0/3221225734/.m3u8
-#EXTINF:-1 group-title="央视频道",CCTV9
-http://39.134.67.148/PLTV/88888888/224/3221225676/1.m3u8
-#EXTINF:-1 group-title="央视频道",CCTV9
-http://ott.mobaibox.com/PLTV/3/224/3221227614/index.m3u8
-#EXTINF:-1 group-title="央视频道",CCTV9
-http://[2409:8087:2001:20:2800:0:df6e:eb21]/wh7f454c46tw4254168827_1850088835/ott.mobaibox.com/PLTV/3/224/3221228303/index.m3u8?icpid=3&RTS=1668594753&from=40&popid=40&hms_devid=2290&prioritypopid=40&vqe=3
 #EXTINF:-1 group-title="央视频道",CCTV9
 http://8.134.101.151/cctvnews.php?id=cctv9
 #EXTINF:-1 group-title="央视频道",CCTV9
@@ -1833,6 +1811,28 @@ http://8.138.7.223/so/tool/live/20261201111447_00008.m3u8
 http://8.138.7.223/so/tool/live/20261107125831_00021.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV9
 http://bobohome.ignorelist.com:20247/migu?id=673168140
+#EXTINF:-1 group-title="央视频道",CCTV9
+http://59.188.94.126:35455/bptv/10000100000000050000000003870752.m3u8
+#EXTINF:-1 group-title="央视频道",CCTV9
+http://59.188.94.126:35455/bptv/10000100000000050000000005002664.m3u8
+#EXTINF:-1 group-title="央视频道",CCTV9
+http://58.57.40.22:9901/tsfile/live/1009_1.m3u8
+#EXTINF:-1 group-title="央视频道",CCTV9
+http://112.46.105.20:8009/hls/509/index.m3u8
+#EXTINF:-1 group-title="央视频道",CCTV9
+http://106.52.196.79/TV/mui.php?id=cctv9
+#EXTINF:-1 group-title="央视频道",CCTV9
+http://39.135.135.38/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225734/index.m3u8
+#EXTINF:-1 group-title="央视频道",CCTV9
+http://39.134.67.108/PLTV/88888888/224/3221225676/1.m3u8
+#EXTINF:-1 group-title="央视频道",CCTV9
+http://39.134.67.148/ottrrs.hl.chinamobile.com/hlj/yd/0/3221225734/.m3u8
+#EXTINF:-1 group-title="央视频道",CCTV9
+http://39.134.67.148/PLTV/88888888/224/3221225676/1.m3u8
+#EXTINF:-1 group-title="央视频道",CCTV9
+http://ott.mobaibox.com/PLTV/3/224/3221227614/index.m3u8
+#EXTINF:-1 group-title="央视频道",CCTV9
+http://[2409:8087:2001:20:2800:0:df6e:eb21]/wh7f454c46tw4254168827_1850088835/ott.mobaibox.com/PLTV/3/224/3221228303/index.m3u8?icpid=3&RTS=1668594753&from=40&popid=40&hms_devid=2290&prioritypopid=40&vqe=3
 #EXTINF:-1 group-title="央视频道",CCTV9
 http://222.86.13.51:9999/rtp/235.254.198.58:1508
 #EXTINF:-1 group-title="央视频道",CCTV9
@@ -1934,13 +1934,27 @@ http://kkk.888.3116598.xyz/api.php?n=tttt&id=sannGl&tk=FgM0vQMejxvG
 #EXTINF:-1 group-title="央视频道",CCTV10
 http://kkk.888.3116598.xyz/api.php?n=tttt&id=ay9SyT&tk=FgM0vQMejxvG
 #EXTINF:-1 group-title="央视频道",CCTV10
+http://120.76.248.139/live/bfgd/4200000129.m3u8
+#EXTINF:-1 group-title="央视频道",CCTV10
+http://8.134.101.151/cctvnews.php?id=cctv10
+#EXTINF:-1 group-title="央视频道",CCTV10
+http://8.134.101.151/cctv10
+#EXTINF:-1 group-title="央视频道",CCTV10
+http://8.134.101.151/cctv10-m
+#EXTINF:-1 group-title="央视频道",CCTV10
+http://8.134.101.151/cctv10-n
+#EXTINF:-1 group-title="央视频道",CCTV10
+http://8.138.7.223/so/tool/live/20261201111447_00009.m3u8
+#EXTINF:-1 group-title="央视频道",CCTV10
+http://8.138.7.223/so/tool/live/20261107125831_00022.m3u8
+#EXTINF:-1 group-title="央视频道",CCTV10
+http://bobohome.ignorelist.com:20247/migu?id=624878405
+#EXTINF:-1 group-title="央视频道",CCTV10
 http://39.164.160.249:9901/tsfile/live/0010_1.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV10
 http://58.57.40.22:9901/tsfile/live/1010_1.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV10
 http://112.46.105.20:8009/hls/506/index.m3u8
-#EXTINF:-1 group-title="央视频道",CCTV10
-http://120.76.248.139/live/bfgd/4200000129.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV10
 http://60.29.124.66:6080/hls/21/index.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV10
@@ -1957,20 +1971,6 @@ http://39.134.67.148/PLTV/88888888/224/3221225677/1.m3u8
 http://ott.mobaibox.com/PLTV/3/224/3221227620/index.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV10
 http://[2409:8087:2001:20:2800:0:df6e:eb21]/wh7f454c46tw30319478_-185824076/ott.mobaibox.com/PLTV/3/224/3221228286/index.m3u8?icpid=3&RTS=1668594824&from=40&popid=40&hms_devid=2290&prioritypopid=40&vqe=3
-#EXTINF:-1 group-title="央视频道",CCTV10
-http://8.134.101.151/cctvnews.php?id=cctv10
-#EXTINF:-1 group-title="央视频道",CCTV10
-http://8.134.101.151/cctv10
-#EXTINF:-1 group-title="央视频道",CCTV10
-http://8.134.101.151/cctv10-m
-#EXTINF:-1 group-title="央视频道",CCTV10
-http://8.134.101.151/cctv10-n
-#EXTINF:-1 group-title="央视频道",CCTV10
-http://8.138.7.223/so/tool/live/20261201111447_00009.m3u8
-#EXTINF:-1 group-title="央视频道",CCTV10
-http://8.138.7.223/so/tool/live/20261107125831_00022.m3u8
-#EXTINF:-1 group-title="央视频道",CCTV10
-http://bobohome.ignorelist.com:20247/migu?id=624878405
 #EXTINF:-1 group-title="央视频道",CCTV10
 http://222.86.13.51:9999/rtp/235.254.198.59:1512
 #EXTINF:-1 group-title="央视频道",CCTV10
@@ -2070,11 +2070,25 @@ http://kkk.888.3116598.xyz/api.php?n=tttt&id=4mwask&tk=FgM0vQMejxvG
 #EXTINF:-1 group-title="央视频道",CCTV11
 http://kkk.888.3116598.xyz/api.php?n=tttt&id=qMIdN3&tk=FgM0vQMejxvG
 #EXTINF:-1 group-title="央视频道",CCTV11
+http://120.76.248.139/live/bfgd/4200000130.m3u8
+#EXTINF:-1 group-title="央视频道",CCTV11
+http://8.134.101.151/cctv11
+#EXTINF:-1 group-title="央视频道",CCTV11
+http://8.134.101.151/cctv1-1
+#EXTINF:-1 group-title="央视频道",CCTV11
+http://8.134.101.151/cctv11-m
+#EXTINF:-1 group-title="央视频道",CCTV11
+http://8.134.101.151/cctv11-n
+#EXTINF:-1 group-title="央视频道",CCTV11
+http://8.138.7.223/so/tool/live/20261201111447_00010.m3u8
+#EXTINF:-1 group-title="央视频道",CCTV11
+http://8.138.7.223/so/tool/live/20261107125831_00023.m3u8
+#EXTINF:-1 group-title="央视频道",CCTV11
+http://bobohome.ignorelist.com:20247/migu?id=667987558
+#EXTINF:-1 group-title="央视频道",CCTV11
 http://39.164.160.249:9901/tsfile/live/0011_1.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV11
 http://58.57.40.22:9901/tsfile/live/1011_1.m3u8
-#EXTINF:-1 group-title="央视频道",CCTV11
-http://120.76.248.139/live/bfgd/4200000130.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV11
 https://piccpndali.v.myalicdn.com/audio/cctv11_2.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV11
@@ -2093,20 +2107,6 @@ http://39.134.67.148/PLTV/88888888/224/3221225517/1.m3u8
 http://ott.mobaibox.com/PLTV/3/224/3221227720/index.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV11
 http://[2409:8087:2001:20:2800:0:df6e:eb23]/wh7f454c46tw105619488_1866436632/ott.mobaibox.com/PLTV/3/224/3221228289/index.m3u8?icpid=3&RTS=1668594900&from=40&popid=40&hms_devid=2291&prioritypopid=40&vqe=3
-#EXTINF:-1 group-title="央视频道",CCTV11
-http://8.134.101.151/cctv11
-#EXTINF:-1 group-title="央视频道",CCTV11
-http://8.134.101.151/cctv1-1
-#EXTINF:-1 group-title="央视频道",CCTV11
-http://8.134.101.151/cctv11-m
-#EXTINF:-1 group-title="央视频道",CCTV11
-http://8.134.101.151/cctv11-n
-#EXTINF:-1 group-title="央视频道",CCTV11
-http://8.138.7.223/so/tool/live/20261201111447_00010.m3u8
-#EXTINF:-1 group-title="央视频道",CCTV11
-http://8.138.7.223/so/tool/live/20261107125831_00023.m3u8
-#EXTINF:-1 group-title="央视频道",CCTV11
-http://bobohome.ignorelist.com:20247/migu?id=667987558
 #EXTINF:-1 group-title="央视频道",CCTV11
 http://222.86.13.51:9999/rtp/235.254.198.7:1304
 #EXTINF:-1 group-title="央视频道",CCTV11
@@ -2145,6 +2145,8 @@ http://116.23.176.91:88/hls/11/index.m3u8
 http://live.aishang.ctlcdn.com/00000110240328_1/playlist.m3u8?CONTENTID=00000110240328_1&AUTHINFO=FABqh274XDn8fkurD5614t%2B1RvYajgx%2Ba3PxUJe1SMO4OjrtFitM6ZQbSJEFffaD35hOAhZdTXOrK0W8QvBRom%2BXaXZYzB%2FQfYjeYzGgKhP%2Fdo%2BXpr4quVxlkA%2BubKvbU1XwJFRgrbX%2BnTs60JauQUrav8kLj%2FPH8LxkDFpzvkq75UfeY%2FVNDZygRZLw4j%2BXtwhj%2FIuXf1hJAU0X%2BheT7g%3D%3D&USERTOKEN=eHKuwve%2F35NVIR5qsO5XsuB0O2BhR0KR
 #EXTINF:-1 group-title="央视频道",CCTV12
 http://74.91.26.218:82/live/cctv12hd.m3u8
+#EXTINF:-1 group-title="央视频道",CCTV12
+http://124.165.251.82:85/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="央视频道",CCTV12
 rtp://239.3.1.64:8124
 #EXTINF:-1 group-title="央视频道",CCTV12
@@ -2200,6 +2202,22 @@ http://kkk.888.3116598.xyz/api.php?n=tttt&id=0RllDc&tk=FgM0vQMejxvG
 #EXTINF:-1 group-title="央视频道",CCTV12
 http://kkk.888.3116598.xyz/api.php?n=tttt&id=UD8j7z&tk=FgM0vQMejxvG
 #EXTINF:-1 group-title="央视频道",CCTV12
+http://8.134.101.151/cctvnews.php?id=cctv12
+#EXTINF:-1 group-title="央视频道",CCTV12
+http://8.134.101.151/cctv12
+#EXTINF:-1 group-title="央视频道",CCTV12
+http://8.134.101.151/cctv12-m
+#EXTINF:-1 group-title="央视频道",CCTV12
+http://8.134.101.151/cctv12-n
+#EXTINF:-1 group-title="央视频道",CCTV12
+http://8.138.7.223/so/tool/live/20261201111447_00011.m3u8
+#EXTINF:-1 group-title="央视频道",CCTV12
+http://8.138.7.223/so/tool/live/20261107125831_00024.m3u8
+#EXTINF:-1 group-title="央视频道",CCTV12
+http://bobohome.ignorelist.com:20247/migu?id=673168185
+#EXTINF:-1 group-title="央视频道",CCTV12
+http://120.76.248.139/live/bfgd/4200000131.m3u8
+#EXTINF:-1 group-title="央视频道",CCTV12
 http://112.46.105.20:8009/hls/507/index.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV12
 http://58.19.43.46:9901/tsfile/live/1031_1.m3u8
@@ -2223,22 +2241,6 @@ http://39.134.67.148/PLTV/88888888/224/3221225669/1.m3u8
 http://ott.mobaibox.com/PLTV/3/224/3221227637/index.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV12
 http://[2409:8087:2001:20:2800:0:df6e:eb23]/wh7f454c46tw185877003_-533945400/ott.mobaibox.com/PLTV/3/224/3221228401/index.m3u8?icpid=3&RTS=1668594980&from=40&popid=40&hms_devid=2291&prioritypopid=40&vqe=3
-#EXTINF:-1 group-title="央视频道",CCTV12
-http://8.134.101.151/cctvnews.php?id=cctv12
-#EXTINF:-1 group-title="央视频道",CCTV12
-http://8.134.101.151/cctv12
-#EXTINF:-1 group-title="央视频道",CCTV12
-http://8.134.101.151/cctv12-m
-#EXTINF:-1 group-title="央视频道",CCTV12
-http://8.134.101.151/cctv12-n
-#EXTINF:-1 group-title="央视频道",CCTV12
-http://8.138.7.223/so/tool/live/20261201111447_00011.m3u8
-#EXTINF:-1 group-title="央视频道",CCTV12
-http://8.138.7.223/so/tool/live/20261107125831_00024.m3u8
-#EXTINF:-1 group-title="央视频道",CCTV12
-http://bobohome.ignorelist.com:20247/migu?id=673168185
-#EXTINF:-1 group-title="央视频道",CCTV12
-http://120.76.248.139/live/bfgd/4200000131.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV12
 http://222.86.13.51:9999/rtp/235.254.198.60:1516
 #EXTINF:-1 group-title="央视频道",CCTV12
@@ -2284,9 +2286,9 @@ http://74.91.26.218:82/live/cctv13hd.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV13
 http://go.bkpcp.top/mg/cctv13
 #EXTINF:-1 group-title="央视频道",CCTV13
-rtp://239.3.1.124:8128
-#EXTINF:-1 group-title="央视频道",CCTV13
 http://ali-m-l.cztv.com/channels/lantian/channel21/1080p.m3u8
+#EXTINF:-1 group-title="央视频道",CCTV13
+rtp://239.3.1.124:8128
 #EXTINF:-1 group-title="央视频道",CCTV13
 http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226316/1.m3u8?
 #EXTINF:-1 group-title="央视频道",CCTV13
@@ -2338,6 +2340,28 @@ http://kkk.888.3116598.xyz/api.php?n=tttt&id=rWsEHS&tk=FgM0vQMejxvG
 #EXTINF:-1 group-title="央视频道",CCTV13
 http://kkk.888.3116598.xyz/api.php?n=tttt&id=a62xON&tk=FgM0vQMejxvG
 #EXTINF:-1 group-title="央视频道",CCTV13
+http://8.134.101.151/cctvnews.php?id=cctv13
+#EXTINF:-1 group-title="央视频道",CCTV13
+http://8.134.101.151/cctv13
+#EXTINF:-1 group-title="央视频道",CCTV13
+http://8.134.101.151/cctv13-m
+#EXTINF:-1 group-title="央视频道",CCTV13
+http://8.134.101.151/cctv13-2
+#EXTINF:-1 group-title="央视频道",CCTV13
+http://8.134.101.151/cctv13-3
+#EXTINF:-1 group-title="央视频道",CCTV13
+http://8.134.101.151/cctv13-4
+#EXTINF:-1 group-title="央视频道",CCTV13
+http://8.134.101.151/cctv13-n
+#EXTINF:-1 group-title="央视频道",CCTV13
+http://8.138.7.223/so/tool/live/20261201111447_00012.m3u8
+#EXTINF:-1 group-title="央视频道",CCTV13
+http://8.138.7.223/so/tool/live/20261104220500_00004.m3u8
+#EXTINF:-1 group-title="央视频道",CCTV13
+http://bobohome.ignorelist.com:20247/migu?id=608807423
+#EXTINF:-1 group-title="央视频道",CCTV13
+http://120.76.248.139/live/bfgd/4200000067.m3u8
+#EXTINF:-1 group-title="央视频道",CCTV13
 https://event.pull.hebtv.com/jishi/cp1.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV13
 http://60.29.124.66:6080/hls/23/index.m3u8
@@ -2363,28 +2387,6 @@ http://39.134.67.148/PLTV/88888888/224/3221226125/1.m3u8
 http://ott.mobaibox.com/PLTV/3/224/3221228224/index.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV13
 http://[2409:8087:2001:20:2800:0:df6e:eb16]/wh7f454c46tw259647455_-1559913959/ott.mobaibox.com/PLTV/3/224/3221228224/index.m3u8?icpid=3&RTS=1668595054&from=40&popid=40&hms_devid=2114&prioritypopid=40&vqe=3
-#EXTINF:-1 group-title="央视频道",CCTV13
-http://8.134.101.151/cctvnews.php?id=cctv13
-#EXTINF:-1 group-title="央视频道",CCTV13
-http://8.134.101.151/cctv13
-#EXTINF:-1 group-title="央视频道",CCTV13
-http://8.134.101.151/cctv13-m
-#EXTINF:-1 group-title="央视频道",CCTV13
-http://8.134.101.151/cctv13-2
-#EXTINF:-1 group-title="央视频道",CCTV13
-http://8.134.101.151/cctv13-3
-#EXTINF:-1 group-title="央视频道",CCTV13
-http://8.134.101.151/cctv13-4
-#EXTINF:-1 group-title="央视频道",CCTV13
-http://8.134.101.151/cctv13-n
-#EXTINF:-1 group-title="央视频道",CCTV13
-http://8.138.7.223/so/tool/live/20261201111447_00012.m3u8
-#EXTINF:-1 group-title="央视频道",CCTV13
-http://8.138.7.223/so/tool/live/20261104220500_00004.m3u8
-#EXTINF:-1 group-title="央视频道",CCTV13
-http://bobohome.ignorelist.com:20247/migu?id=608807423
-#EXTINF:-1 group-title="央视频道",CCTV13
-http://120.76.248.139/live/bfgd/4200000067.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV13
 http://222.86.13.51:9999/rtp/235.254.198.9:1312
 #EXTINF:-1 group-title="央视频道",CCTV13
@@ -2494,9 +2496,21 @@ http://kkk.888.3116598.xyz/api.php?n=tttt&id=DxuQh6&tk=FgM0vQMejxvG
 #EXTINF:-1 group-title="央视频道",CCTV14
 http://kkk.888.3116598.xyz/api.php?n=tttt&id=DZackR&tk=FgM0vQMejxvG
 #EXTINF:-1 group-title="央视频道",CCTV14
-http://58.57.40.22:9901/tsfile/live/1014_1.m3u8
-#EXTINF:-1 group-title="央视频道",CCTV14
 http://120.76.248.139/live/bfgd/4200000132.m3u8
+#EXTINF:-1 group-title="央视频道",CCTV14
+http://8.134.101.151/cctv14
+#EXTINF:-1 group-title="央视频道",CCTV14
+http://8.134.101.151/cctv14-m
+#EXTINF:-1 group-title="央视频道",CCTV14
+http://8.134.101.151/cctv14-n
+#EXTINF:-1 group-title="央视频道",CCTV14
+http://8.138.7.223/so/tool/live/20261201111447_00013.m3u8
+#EXTINF:-1 group-title="央视频道",CCTV14
+http://8.138.7.223/so/tool/live/20261107125831_00025.m3u8
+#EXTINF:-1 group-title="央视频道",CCTV14
+http://bobohome.ignorelist.com:20247/migu?id=624878440
+#EXTINF:-1 group-title="央视频道",CCTV14
+http://58.57.40.22:9901/tsfile/live/1014_1.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV14
 http://171.118.162.212:9003//hls/15/index.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV14
@@ -2517,18 +2531,6 @@ http://39.134.67.148/PLTV/88888888/224/3221225674/1.m3u8
 http://ott.mobaibox.com/PLTV/3/224/3221227693/index.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV14
 http://[2409:8087:2001:20:2800:0:df6e:eb22]/wh7f454c46tw340147088_1594094424/ott.mobaibox.com/PLTV/3/224/3221228292/index.m3u8?icpid=3&RTS=1668595134&from=40&popid=40&hms_devid=2291&prioritypopid=40&vqe=3
-#EXTINF:-1 group-title="央视频道",CCTV14
-http://8.134.101.151/cctv14
-#EXTINF:-1 group-title="央视频道",CCTV14
-http://8.134.101.151/cctv14-m
-#EXTINF:-1 group-title="央视频道",CCTV14
-http://8.134.101.151/cctv14-n
-#EXTINF:-1 group-title="央视频道",CCTV14
-http://8.138.7.223/so/tool/live/20261201111447_00013.m3u8
-#EXTINF:-1 group-title="央视频道",CCTV14
-http://8.138.7.223/so/tool/live/20261107125831_00025.m3u8
-#EXTINF:-1 group-title="央视频道",CCTV14
-http://bobohome.ignorelist.com:20247/migu?id=624878440
 #EXTINF:-1 group-title="央视频道",CCTV14
 http://222.86.13.51:9999/rtp/235.254.198.61:1520
 #EXTINF:-1 group-title="央视频道",CCTV14
@@ -2573,6 +2575,8 @@ http://live.aishang.ctlcdn.com/00000110240253_1/playlist.m3u8?CONTENTID=00000110
 http://39.134.24.166/dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226193/index.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV15
 http://74.91.26.218:82/live/cctv15hd.m3u8
+#EXTINF:-1 group-title="央视频道",CCTV15
+http://gmxw.7766.org:808/hls/102/index.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV15
 rtp://239.3.1.153:8136
 #EXTINF:-1 group-title="央视频道",CCTV15
@@ -2624,9 +2628,21 @@ http://kkk.888.3116598.xyz/api.php?n=tttt&id=ETisb8&tk=FgM0vQMejxvG
 #EXTINF:-1 group-title="央视频道",CCTV15
 http://kkk.888.3116598.xyz/api.php?n=tttt&id=uDvEKH&tk=FgM0vQMejxvG
 #EXTINF:-1 group-title="央视频道",CCTV15
-http://58.57.40.22:9901/tsfile/live/1015_1.m3u8
-#EXTINF:-1 group-title="央视频道",CCTV15
 http://120.76.248.139/live/bfgd/4200000133.m3u8
+#EXTINF:-1 group-title="央视频道",CCTV15
+http://8.134.101.151/cctv15
+#EXTINF:-1 group-title="央视频道",CCTV15
+http://8.134.101.151/cctv15-m
+#EXTINF:-1 group-title="央视频道",CCTV15
+http://8.134.101.151/cctv15-n
+#EXTINF:-1 group-title="央视频道",CCTV15
+http://8.138.7.223/so/tool/live/20261201111447_00014.m3u8
+#EXTINF:-1 group-title="央视频道",CCTV15
+http://8.138.7.223/so/tool/live/20261107125831_00026.m3u8
+#EXTINF:-1 group-title="央视频道",CCTV15
+http://bobohome.ignorelist.com:20247/migu?id=673168223
+#EXTINF:-1 group-title="央视频道",CCTV15
+http://58.57.40.22:9901/tsfile/live/1015_1.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV15
 http://39.165.196.149:9003//hls/15/index.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV15
@@ -2647,18 +2663,6 @@ http://39.134.67.148/PLTV/88888888/224/3221225513/1.m3u8
 http://ott.mobaibox.com/PLTV/3/224/3221227723/index.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV15
 http://[2409:8087:2001:20:2800:0:df6e:eb22]/wh7f454c46tw434828587_188325560/ott.mobaibox.com/PLTV/3/224/3221228404/index.m3u8?icpid=3&RTS=1668595229&from=40&popid=40&hms_devid=2291&prioritypopid=40&vqe=3
-#EXTINF:-1 group-title="央视频道",CCTV15
-http://8.134.101.151/cctv15
-#EXTINF:-1 group-title="央视频道",CCTV15
-http://8.134.101.151/cctv15-m
-#EXTINF:-1 group-title="央视频道",CCTV15
-http://8.134.101.151/cctv15-n
-#EXTINF:-1 group-title="央视频道",CCTV15
-http://8.138.7.223/so/tool/live/20261201111447_00014.m3u8
-#EXTINF:-1 group-title="央视频道",CCTV15
-http://8.138.7.223/so/tool/live/20261107125831_00026.m3u8
-#EXTINF:-1 group-title="央视频道",CCTV15
-http://bobohome.ignorelist.com:20247/migu?id=673168223
 #EXTINF:-1 group-title="央视频道",CCTV15
 http://222.86.13.51:9999/rtp/235.254.198.11:1320
 #EXTINF:-1 group-title="央视频道",CCTV15
@@ -2748,6 +2752,12 @@ http://kkk.888.3116598.xyz/api.php?n=tttt&id=WDJR2O&tk=FgM0vQMejxvG
 #EXTINF:-1 group-title="央视频道",CCTV16
 http://kkk.888.3116598.xyz/api.php?n=tttt&id=hS36LX&tk=FgM0vQMejxvG
 #EXTINF:-1 group-title="央视频道",CCTV16
+http://8.134.101.151/cctv16
+#EXTINF:-1 group-title="央视频道",CCTV16
+http://8.134.101.151/cctv16-n
+#EXTINF:-1 group-title="央视频道",CCTV16
+http://8.138.7.223/so/tool/live/20261107125831_00027.m3u8
+#EXTINF:-1 group-title="央视频道",CCTV16
 http://59.188.94.126:35455/bptv/10000100000000050000000004972604.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV16
 http://171.118.162.212:9003//hls/17/index.m3u8
@@ -2769,12 +2779,6 @@ http://39.134.67.148/PLTV/88888888/224/3221225893/1.m3u8
 http://ott.mobaibox.com/PLTV/3/224/3221228168/index.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV16
 http://[2409:8087:2001:20:2800:0:df6e:eb0b]/wh7f454c46tw456909575_2098882473/ott.mobaibox.com/PLTV/3/224/3221228144/index.m3u8?icpid=3&RTS=1668595251&from=40&popid=40&hms_devid=2038&prioritypopid=40&vqe=3
-#EXTINF:-1 group-title="央视频道",CCTV16
-http://8.134.101.151/cctv16
-#EXTINF:-1 group-title="央视频道",CCTV16
-http://8.134.101.151/cctv16-n
-#EXTINF:-1 group-title="央视频道",CCTV16
-http://8.138.7.223/so/tool/live/20261107125831_00027.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV16
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226100/index.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV16
@@ -2856,11 +2860,25 @@ http://kkk.888.3116598.xyz/api.php?n=tttt&id=mKG6Oi&tk=FgM0vQMejxvG
 #EXTINF:-1 group-title="央视频道",CCTV17
 http://kkk.888.3116598.xyz/api.php?n=tttt&id=FikbIE&tk=FgM0vQMejxvG
 #EXTINF:-1 group-title="央视频道",CCTV17
+http://120.76.248.139/live/bfgd/4200000204.m3u8
+#EXTINF:-1 group-title="央视频道",CCTV17
+http://8.134.101.151/cctvnews.php?id=cctv17
+#EXTINF:-1 group-title="央视频道",CCTV17
+http://8.134.101.151/cctv17
+#EXTINF:-1 group-title="央视频道",CCTV17
+http://8.134.101.151/cctv17-m
+#EXTINF:-1 group-title="央视频道",CCTV17
+http://8.134.101.151/cctv17-n
+#EXTINF:-1 group-title="央视频道",CCTV17
+http://8.138.7.223/so/tool/live/20261201111447_00015.m3u8
+#EXTINF:-1 group-title="央视频道",CCTV17
+http://8.138.7.223/so/tool/live/20261107125831_00028.m3u8
+#EXTINF:-1 group-title="央视频道",CCTV17
+http://bobohome.ignorelist.com:20247/migu?id=673168256
+#EXTINF:-1 group-title="央视频道",CCTV17
 http://59.188.94.126:35455/bptv/10000100000000050000000003870758.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV17
 http://58.57.40.22:9901/tsfile/live/0019_1.m3u8
-#EXTINF:-1 group-title="央视频道",CCTV17
-http://120.76.248.139/live/bfgd/4200000204.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV17
 http://1b6467f415.iok.la:9931/tsfile/live/1130_1.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV17
@@ -2879,20 +2897,6 @@ http://39.134.67.148/PLTV/88888888/224/3221225708/1.m3u8
 http://ott.mobaibox.com/PLTV/3/224/3221227592/index.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV17
 http://[2409:8087:2001:20:2800:0:df6e:eb23]/wh7f454c46tw483903016_-67353299/ott.mobaibox.com/PLTV/3/224/3221228407/index.m3u8?icpid=3&RTS=1668595278&from=40&popid=40&hms_devid=2291&prioritypopid=40&vqe=3
-#EXTINF:-1 group-title="央视频道",CCTV17
-http://8.134.101.151/cctvnews.php?id=cctv17
-#EXTINF:-1 group-title="央视频道",CCTV17
-http://8.134.101.151/cctv17
-#EXTINF:-1 group-title="央视频道",CCTV17
-http://8.134.101.151/cctv17-m
-#EXTINF:-1 group-title="央视频道",CCTV17
-http://8.134.101.151/cctv17-n
-#EXTINF:-1 group-title="央视频道",CCTV17
-http://8.138.7.223/so/tool/live/20261201111447_00015.m3u8
-#EXTINF:-1 group-title="央视频道",CCTV17
-http://8.138.7.223/so/tool/live/20261107125831_00028.m3u8
-#EXTINF:-1 group-title="央视频道",CCTV17
-http://bobohome.ignorelist.com:20247/migu?id=673168256
 #EXTINF:-1 group-title="央视频道",CCTV17
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225765/index.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV17
@@ -2934,9 +2938,9 @@ http://live.aishang.ctlcdn.com/00000110240326_1/playlist.m3u8?CONTENTID=00000110
 #EXTINF:-1 group-title="央视频道",CCTV4K
 http://198.204.240.250:82/live/cctv4k.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV4K
-rtp://239.3.1.245:2000
-#EXTINF:-1 group-title="央视频道",CCTV4K
 http://vip1.xinketongxun.fun:8082/tsfile/live/1026_1.m3u8
+#EXTINF:-1 group-title="央视频道",CCTV4K
+rtp://239.3.1.245:2000
 #EXTINF:-1 group-title="央视频道",CCTV4K
 http://liveop.cctv.cn/hls/4KHD/playlist.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV4K
@@ -2944,11 +2948,11 @@ http://27.222.3.214/liveali-tp4k.cctv.cn/live/4K10M.stream/playlist.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV4K
 http://[2409:8087:2001:20:2800:0:df6e:eb13]/ott.mobaibox.com/PLTV/3/224/3221228228/index.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV4K
-http://ott.mobaibox.com/PLTV/3/224/3221228472/index.m3u8
-#EXTINF:-1 group-title="央视频道",CCTV4K
 http://8.134.101.151/cctvnews.php?id=cctv4k
 #EXTINF:-1 group-title="央视频道",CCTV4K
 http://8.134.101.151/cctv4k
+#EXTINF:-1 group-title="央视频道",CCTV4K
+http://ott.mobaibox.com/PLTV/3/224/3221228472/index.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV4K
 http://[2409:8087:3408:20:5040::106]:18890/PLTV/88888888/224/3221226998/index.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV4K
@@ -2962,9 +2966,9 @@ https://tv.cry33.com/ys4k.php?id=8k
 #EXTINF:-1 group-title="央视频道",CCTV8K
 http://[2409:8087:2001:20:2800:0:df6e:eb03]/ott.mobaibox.com/PLTV/4/224/3221228165/index.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV8K
-http://ott.mobaibox.com/PLTV/3/224/3221228165/index.m3u8
-#EXTINF:-1 group-title="央视频道",CCTV8K
 http://8.134.101.151/cctv8k
+#EXTINF:-1 group-title="央视频道",CCTV8K
+http://ott.mobaibox.com/PLTV/3/224/3221228165/index.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV8K
 http://[2409:8087:2001:20:2800:0:df6e:eb02]/ott.mobaibox.com/PLTV/3/224/3221228165/index.m3u8
 #EXTINF:-1 group-title="央视频道",CGTN
@@ -2988,8 +2992,6 @@ http://kkk.888.3116598.xyz/api.php?n=tttt&id=qllcyq&tk=FgM0vQMejxvG
 #EXTINF:-1 group-title="央视频道",CGTN
 http://kkk.888.3116598.xyz/api.php?n=tttt&id=5MNZt3&tk=FgM0vQMejxvG
 #EXTINF:-1 group-title="央视频道",CGTN
-https://news.cgtn.com/resource/live/english/cgtn-news.m3u8
-#EXTINF:-1 group-title="央视频道",CGTN
 http://8.138.7.223/so/tool/live/20261108072217_00003.m3u8
 #EXTINF:-1 group-title="央视频道",CGTN
 http://8.138.7.223/so/tool/live/20261108072217_00002.m3u8
@@ -3007,6 +3009,8 @@ http://8.134.101.151/cgtn
 http://120.76.248.139/live/bfgd/4200000134.m3u8
 #EXTINF:-1 group-title="央视频道",CGTN
 http://120.76.248.139/live/bfgd/4200000305.m3u8
+#EXTINF:-1 group-title="央视频道",CGTN
+https://news.cgtn.com/resource/live/english/cgtn-news.m3u8
 #EXTINF:-1 group-title="央视频道",CGTN
 http://httplive.slave.bfgd.com.cn:14311/playurl?playtype=live&amp;protocol=http&amp;accesstoken=R5F2408FEU3198804BK78052214IE73560DFP2BF4M340CE68V0Z339CBW1626D4D261E46FEA&amp;playtoken=ABCDEFGH&amp;programid=4200000305
 #EXTINF:-1 group-title="央视频道",CGTN
@@ -3036,11 +3040,11 @@ http://kkk.888.3116598.xyz/api.php?n=tttt&id=D3LTjJ&tk=FgM0vQMejxvG
 #EXTINF:-1 group-title="央视频道",CETV1
 http://kkk.888.3116598.xyz/api.php?n=tttt&id=qYvFjP&tk=FgM0vQMejxvG
 #EXTINF:-1 group-title="央视频道",CETV1
+http://bobohome.ignorelist.com:20247/migu?id=923287154
+#EXTINF:-1 group-title="央视频道",CETV1
 http://39.134.67.148/ottrrs.hl.chinamobile.com/hlj/yd/0/3221225652/.m3u8
 #EXTINF:-1 group-title="央视频道",CETV1
 http://39.134.67.148/PLTV/88888888/224/3221225563/1.m3u8
-#EXTINF:-1 group-title="央视频道",CETV1
-http://bobohome.ignorelist.com:20247/migu?id=923287154
 #EXTINF:-1 group-title="央视频道",CETV1
 http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221225753/index.m3u8
 #EXTINF:-1 group-title="央视频道",CETV1
@@ -3126,13 +3130,13 @@ http://kkk.888.3116598.xyz/api.php?n=tttt&id=cFDXDG&tk=FgM0vQMejxvG
 #EXTINF:-1 group-title="央视频道",CETV4
 http://kkk.888.3116598.xyz/api.php?n=tttt&id=rhrCc8&tk=FgM0vQMejxvG
 #EXTINF:-1 group-title="央视频道",CETV4
-http://www.xzbn.site:35455/itv/5000000011000031126.m3u8?cdn=bestzb
-#EXTINF:-1 group-title="央视频道",CETV4
 http://8.134.101.151/cetv4
 #EXTINF:-1 group-title="央视频道",CETV4
 http://8.138.7.223/so/tool/live/20261201111421_00026.m3u8
 #EXTINF:-1 group-title="央视频道",CETV4
 http://bobohome.ignorelist.com:20247/migu?id=923287339
+#EXTINF:-1 group-title="央视频道",CETV4
+http://www.xzbn.site:35455/itv/5000000011000031126.m3u8?cdn=bestzb
 #EXTINF:-1 group-title="央视频道",CETV4
 http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226225/index.m3u8
 #EXTINF:-1 group-title="央视频道",CETV4
@@ -3260,11 +3264,11 @@ http://[2409:8087:7001:20:2::3]/dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221
 #EXTINF:-1 group-title="央视频道",CCTV高尔夫网球
 http://111.20.35.108:6610/yinhe/2/ch00000090990000002497/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
 #EXTINF:-1 group-title="卫视频道",湖南卫视
-rtp://239.3.1.112:3002
-#EXTINF:-1 group-title="卫视频道",湖南卫视
 http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
 #EXTINF:-1 group-title="卫视频道",湖南卫视
 http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
+#EXTINF:-1 group-title="卫视频道",湖南卫视
+rtp://239.3.1.112:3002
 #EXTINF:-1 group-title="卫视频道",湖南卫视
 http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226509/1.m3u8?zoneoffset=480&servicetype=1&icpid=&limitflux=-1&limitdur=-1&tenantId=8601&accountinfo=%7E%7EV2.0%7EIGb_ib7rnBX9_sANRKq9sg%7EpK8OKM5JoJWWbLRyLfPcUMkwWZ90MzSI9S9PDltJsYzd0ZGcS3Tkh7syciNKJa-w60mDOdwtDyoNwCx9aRgzHNH9AUREV_qvNJtXHRPzYw0%7EExtInfo9bj61dxzlMXrsixrqcFYPg%3D%3D%3A20221022013542%2C915973%2C119.123.71.209%2C20221022013542%2C10000100000000050000000003873458%2C915973%2C-1%2C0%2C1%2C%2C%2C2%2C%2C%2C%2C2%2C%2C10000100000000060000000007253514_0%2CEND&GuardEncType=2
 #EXTINF:-1 group-title="卫视频道",湖南卫视
@@ -3286,6 +3290,12 @@ http://kkk.888.3116598.xyz/api.php?n=tttt&id=7S9SpX&tk=FgM0vQMejxvG
 #EXTINF:-1 group-title="卫视频道",湖南卫视
 http://kkk.888.3116598.xyz/api.php?n=tttt&id=F8VLrG&tk=FgM0vQMejxvG
 #EXTINF:-1 group-title="卫视频道",湖南卫视
+http://8.134.101.151/hunan
+#EXTINF:-1 group-title="卫视频道",湖南卫视
+http://8.138.7.223/so/tool/live/20261201111447_00019.m3u8
+#EXTINF:-1 group-title="卫视频道",湖南卫视
+http://120.76.248.139/live/bfgd/4200000086.m3u8
+#EXTINF:-1 group-title="卫视频道",湖南卫视
 http://39.134.65.181/PLTV/88888888/224/3221225506/1.m3u8
 #EXTINF:-1 group-title="卫视频道",湖南卫视
 http://39.134.65.173/PLTV/88888888/224/3221225506/1.m3u8
@@ -3295,12 +3305,6 @@ http://39.134.65.183/PLTV/88888888/224/3221225506/1.m3u8
 http://39.134.65.175/PLTV/88888888/224/3221225506/1.m3u8
 #EXTINF:-1 group-title="卫视频道",湖南卫视
 http://ott.mobaibox.com/PLTV/3/224/3221227482/index.m3u8
-#EXTINF:-1 group-title="卫视频道",湖南卫视
-http://8.134.101.151/hunan
-#EXTINF:-1 group-title="卫视频道",湖南卫视
-http://8.138.7.223/so/tool/live/20261201111447_00019.m3u8
-#EXTINF:-1 group-title="卫视频道",湖南卫视
-http://120.76.248.139/live/bfgd/4200000086.m3u8
 #EXTINF:-1 group-title="卫视频道",湖南卫视
 http://222.86.13.51:9999/rtp/235.254.198.62:1524
 #EXTINF:-1 group-title="卫视频道",湖南卫视
@@ -3360,17 +3364,17 @@ http://live.aishang.ctlcdn.com/00000110240130_1/playlist.m3u8?CONTENTID=00000110
 #EXTINF:-1 group-title="卫视频道",湖南卫视
 http://[2409:8087:74f0:22::5]:6410/270000001128/9900000523/index.m3u8?channel-id=newtv&livemode=4&Contentid=9900000523
 #EXTINF:-1 group-title="卫视频道",浙江卫视
-rtp://239.3.1.114:3004
-#EXTINF:-1 group-title="卫视频道",浙江卫视
 https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8
+#EXTINF:-1 group-title="卫视频道",浙江卫视
+https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8?
+#EXTINF:-1 group-title="卫视频道",浙江卫视
+http://ali-xwl.cztv.com/live/channel011080Plxw.m3u8
 #EXTINF:-1 group-title="卫视频道",浙江卫视
 http://ali-vl.cztv.com/channels/lantian/channel001/360p.m3u8
 #EXTINF:-1 group-title="卫视频道",浙江卫视
 http://ali-m-l.cztv.com/channels/lantian/channel01/1080p.m3u8
 #EXTINF:-1 group-title="卫视频道",浙江卫视
-http://ali-xwl.cztv.com/live/channel011080Plxw.m3u8
-#EXTINF:-1 group-title="卫视频道",浙江卫视
-https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8?
+rtp://239.3.1.114:3004
 #EXTINF:-1 group-title="卫视频道",浙江卫视
 http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226899/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7ETYfTgTra_pUx2cPrgZ_BDw%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND
 #EXTINF:-1 group-title="卫视频道",浙江卫视
@@ -3396,6 +3400,16 @@ http://kkk.888.3116598.xyz/api.php?n=tttt&id=KV23BZ&tk=FgM0vQMejxvG
 #EXTINF:-1 group-title="卫视频道",浙江卫视
 http://kkk.888.3116598.xyz/api.php?n=tttt&id=3erJTZ&tk=FgM0vQMejxvG
 #EXTINF:-1 group-title="卫视频道",浙江卫视
+http://8.134.101.151/zhejiang
+#EXTINF:-1 group-title="卫视频道",浙江卫视
+http://8.138.7.223/so/tool/live/20261205082241_00010.m3u8
+#EXTINF:-1 group-title="卫视频道",浙江卫视
+http://8.138.7.223/so/tool/live/20261201111447_00020.m3u8
+#EXTINF:-1 group-title="卫视频道",浙江卫视
+http://8.138.7.223/so/tool/live/20261103204729_00001.m3u8
+#EXTINF:-1 group-title="卫视频道",浙江卫视
+http://120.76.248.139/live/bfgd/4200000094.m3u8
+#EXTINF:-1 group-title="卫视频道",浙江卫视
 http://39.134.67.108/PLTV/88888888/224/3221225959/1.m3u8
 #EXTINF:-1 group-title="卫视频道",浙江卫视
 http://39.134.65.162/PLTV/88888888/224/3221225514/1.m3u8
@@ -3409,16 +3423,6 @@ http://39.134.65.173/PLTV/88888888/224/3221225514/1.m3u8
 http://ott.mobaibox.com/PLTV/3/224/3221227491/index.m3u8
 #EXTINF:-1 group-title="卫视频道",浙江卫视
 http://[2409:8087:2001:20:2800:0:df6e:eb11]/wh7f454c46tw1197826796_-265147758/ott.mobaibox.com/PLTV/3/224/3221227491/index.m3u8?icpid=3&RTS=1669699798&from=40&popid=40&hms_devid=2110&prioritypopid=40&vqe=3
-#EXTINF:-1 group-title="卫视频道",浙江卫视
-http://8.134.101.151/zhejiang
-#EXTINF:-1 group-title="卫视频道",浙江卫视
-http://8.138.7.223/so/tool/live/20261205082241_00010.m3u8
-#EXTINF:-1 group-title="卫视频道",浙江卫视
-http://8.138.7.223/so/tool/live/20261201111447_00020.m3u8
-#EXTINF:-1 group-title="卫视频道",浙江卫视
-http://8.138.7.223/so/tool/live/20261103204729_00001.m3u8
-#EXTINF:-1 group-title="卫视频道",浙江卫视
-http://120.76.248.139/live/bfgd/4200000094.m3u8
 #EXTINF:-1 group-title="卫视频道",浙江卫视
 http://222.86.13.51:9999/rtp/235.254.198.63:1528
 #EXTINF:-1 group-title="卫视频道",浙江卫视
@@ -3478,11 +3482,9 @@ http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221225798/index.m3u8#http://
 #EXTINF:-1 group-title="卫视频道",浙江卫视
 http://[2409:8087:74f0:22::5]:6410/270000001128/9900000531/index.m3u8?channel-id=newtv&livemode=4&Contentid=9900000531
 #EXTINF:-1 group-title="卫视频道",东方卫视
-rtp://239.3.1.119:3006
-#EXTINF:-1 group-title="卫视频道",东方卫视
 http://bp-resource-dfl.bestv.cn/155/3/video.m3u8
 #EXTINF:-1 group-title="卫视频道",东方卫视
-http://bp-resource-dfl.bestv.cn/148/3/video.m3u8
+rtp://239.3.1.119:3006
 #EXTINF:-1 group-title="卫视频道",东方卫视
 http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226898/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7E0uh4lyjjBCCN7TCq21vSIQ%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND
 #EXTINF:-1 group-title="卫视频道",东方卫视
@@ -3506,6 +3508,12 @@ http://kkk.888.3116598.xyz/api.php?n=tttt&id=KpSK4i&tk=FgM0vQMejxvG
 #EXTINF:-1 group-title="卫视频道",东方卫视
 http://kkk.888.3116598.xyz/api.php?n=tttt&id=ZykvNW&tk=FgM0vQMejxvG
 #EXTINF:-1 group-title="卫视频道",东方卫视
+http://8.134.101.151/dongfang
+#EXTINF:-1 group-title="卫视频道",东方卫视
+http://8.138.7.223/so/tool/live/20261201111447_00021.m3u8
+#EXTINF:-1 group-title="卫视频道",东方卫视
+http://bobohome.ignorelist.com:20247/migu?id=651632648
+#EXTINF:-1 group-title="卫视频道",东方卫视
 http://106.52.196.79/TV/mui.php?id=dfws
 #EXTINF:-1 group-title="卫视频道",东方卫视
 http://39.134.67.108/PLTV/88888888/224/3221225942/1.m3u
@@ -3517,12 +3525,6 @@ http://39.134.65.173/PLTV/88888888/224/3221225672/1.m3u8
 http://39.134.65.175/PLTV/88888888/224/3221225672/1.m3u8
 #EXTINF:-1 group-title="卫视频道",东方卫视
 http://[2409:8087:2001:20:2800:0:df6e:eb16]/wh7f454c46tw2542426131_1585848046/ott.mobaibox.com/PLTV/3/224/3221227511/index.m3u8?icpid=3&RTS=1668597336&from=40&popid=40&hms_devid=2114&prioritypopid=40&vqe=3
-#EXTINF:-1 group-title="卫视频道",东方卫视
-http://8.134.101.151/dongfang
-#EXTINF:-1 group-title="卫视频道",东方卫视
-http://8.138.7.223/so/tool/live/20261201111447_00021.m3u8
-#EXTINF:-1 group-title="卫视频道",东方卫视
-http://bobohome.ignorelist.com:20247/migu?id=651632648
 #EXTINF:-1 group-title="卫视频道",东方卫视
 http://222.86.13.51:9999/rtp/235.254.198.73:1568
 #EXTINF:-1 group-title="卫视频道",东方卫视
@@ -3614,6 +3616,14 @@ http://kkk.888.3116598.xyz/api.php?n=tttt&id=kTrxmd&tk=FgM0vQMejxvG
 #EXTINF:-1 group-title="卫视频道",北京卫视
 http://kkk.888.3116598.xyz/api.php?n=tttt&id=Jm7bhg&tk=FgM0vQMejxvG
 #EXTINF:-1 group-title="卫视频道",北京卫视
+http://8.134.101.151/beijing
+#EXTINF:-1 group-title="卫视频道",北京卫视
+http://8.138.7.223/so/tool/live/20261201111447_00016.m3u8
+#EXTINF:-1 group-title="卫视频道",北京卫视
+http://bobohome.ignorelist.com:20247/migu?id=630287636
+#EXTINF:-1 group-title="卫视频道",北京卫视
+http://120.76.248.139/live/bfgd/4200000083.m3u8
+#EXTINF:-1 group-title="卫视频道",北京卫视
 http://39.134.67.108/PLTV/88888888/224/3221225931/1.m3u8
 #EXTINF:-1 group-title="卫视频道",北京卫视
 http://39.134.65.179/PLTV/88888888/224/3221225678/1.m3u8
@@ -3623,14 +3633,6 @@ http://39.134.65.173/PLTV/88888888/224/3221225678/1.m3u8
 http://ott.mobaibox.com/PLTV/3/224/3221227508/index.m3u8
 #EXTINF:-1 group-title="卫视频道",北京卫视
 http://[2409:8087:2001:20:2800:0:df6e:eb0b]/wh7f454c46tw2687876293_-1703018199/ott.mobaibox.com/PLTV/3/224/3221227508/index.m3u8?icpid=3&RTS=1668597482&from=40&popid=40&hms_devid=2038&prioritypopid=40&vqe=3
-#EXTINF:-1 group-title="卫视频道",北京卫视
-http://8.134.101.151/beijing
-#EXTINF:-1 group-title="卫视频道",北京卫视
-http://8.138.7.223/so/tool/live/20261201111447_00016.m3u8
-#EXTINF:-1 group-title="卫视频道",北京卫视
-http://bobohome.ignorelist.com:20247/migu?id=630287636
-#EXTINF:-1 group-title="卫视频道",北京卫视
-http://120.76.248.139/live/bfgd/4200000083.m3u8
 #EXTINF:-1 group-title="卫视频道",北京卫视
 http://222.86.13.51:9999/rtp/235.254.198.66:1540
 #EXTINF:-1 group-title="卫视频道",北京卫视
@@ -3716,6 +3718,16 @@ http://kkk.888.3116598.xyz/api.php?n=tttt&id=aDAKgo&tk=FgM0vQMejxvG
 #EXTINF:-1 group-title="卫视频道",江苏卫视
 http://kkk.888.3116598.xyz/api.php?n=tttt&id=qpngMC&tk=FgM0vQMejxvG
 #EXTINF:-1 group-title="卫视频道",江苏卫视
+http://8.134.101.151/jiangsu
+#EXTINF:-1 group-title="卫视频道",江苏卫视
+http://8.138.7.223/so/tool/live/20261205082241_00011.m3u8
+#EXTINF:-1 group-title="卫视频道",江苏卫视
+http://8.138.7.223/so/tool/live/20261201111447_00023.m3u8
+#EXTINF:-1 group-title="卫视频道",江苏卫视
+http://bobohome.ignorelist.com:20247/migu?id=623899368
+#EXTINF:-1 group-title="卫视频道",江苏卫视
+http://120.76.248.139/live/bfgd/4200000085.m3u8
+#EXTINF:-1 group-title="卫视频道",江苏卫视
 http://106.52.196.79/TV/mui.php?id=jsws
 #EXTINF:-1 group-title="卫视频道",江苏卫视
 http://39.134.67.108/PLTV/88888888/224/3221225938/1.m3u8
@@ -3733,16 +3745,6 @@ http://8.138.7.223/tv/jstv.php?id=jsws
 http://ott.mobaibox.com/PLTV/3/224/3221228097/index.m3u8
 #EXTINF:-1 group-title="卫视频道",江苏卫视
 http://[2409:8087:2001:20:2800:0:df6e:eb12]/wh7f454c46tw2983110475_-1591539074/ott.mobaibox.com/PLTV/3/224/3221228097/index.m3u8?icpid=3&RTS=1668597777&from=40&popid=40&hms_devid=2112&prioritypopid=40&vqe=3
-#EXTINF:-1 group-title="卫视频道",江苏卫视
-http://8.134.101.151/jiangsu
-#EXTINF:-1 group-title="卫视频道",江苏卫视
-http://8.138.7.223/so/tool/live/20261205082241_00011.m3u8
-#EXTINF:-1 group-title="卫视频道",江苏卫视
-http://8.138.7.223/so/tool/live/20261201111447_00023.m3u8
-#EXTINF:-1 group-title="卫视频道",江苏卫视
-http://bobohome.ignorelist.com:20247/migu?id=623899368
-#EXTINF:-1 group-title="卫视频道",江苏卫视
-http://120.76.248.139/live/bfgd/4200000085.m3u8
 #EXTINF:-1 group-title="卫视频道",江苏卫视
 http://222.86.13.51:9999/rtp/235.254.198.64:1532
 #EXTINF:-1 group-title="卫视频道",江苏卫视
@@ -3798,9 +3800,9 @@ http://live.aishang.ctlcdn.com/00000110240133_1/playlist.m3u8?CONTENTID=00000110
 #EXTINF:-1 group-title="卫视频道",江苏卫视
 http://[2409:8087:74f0:22::6]:6410/270000001128/9900000524/index.m3u8?channel-id=newtv&livemode=4&Contentid=9900000524
 #EXTINF:-1 group-title="卫视频道",东南卫视
-rtp://239.3.1.156:8148
-#EXTINF:-1 group-title="卫视频道",东南卫视
 http://live.zohi.tv/video/s10001-fztv-3/index.m3u8
+#EXTINF:-1 group-title="卫视频道",东南卫视
+rtp://239.3.1.156:8148
 #EXTINF:-1 group-title="卫视频道",东南卫视
 http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226991/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7EQ6F5Mjgs0tJyEArWFL3vQA%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND
 #EXTINF:-1 group-title="卫视频道",东南卫视
@@ -3824,15 +3826,15 @@ http://kkk.888.3116598.xyz/api.php?n=tttt&id=rhgaDE&tk=FgM0vQMejxvG
 #EXTINF:-1 group-title="卫视频道",东南卫视
 http://kkk.888.3116598.xyz/api.php?n=tttt&id=vUcYGB&tk=FgM0vQMejxvG
 #EXTINF:-1 group-title="卫视频道",东南卫视
-http://39.134.67.108/PLTV/88888888/224/3221225950/1.m3u8
-#EXTINF:-1 group-title="卫视频道",东南卫视
-http://[2409:8087:2001:20:2800:0:df6e:eb0a]/wh7f454c46tw2900649569_-743777193/ott.mobaibox.com/PLTV/3/224/3221227670/index.m3u8?icpid=3&RTS=1669701501&from=40&popid=40&hms_devid=2038&prioritypopid=40&vqe=3
-#EXTINF:-1 group-title="卫视频道",东南卫视
 http://8.134.101.151/dongnan
 #EXTINF:-1 group-title="卫视频道",东南卫视
 http://8.138.7.223/so/tool/live/20261201111447_00024.m3u8
 #EXTINF:-1 group-title="卫视频道",东南卫视
 http://bobohome.ignorelist.com:20247/migu?id=849116810
+#EXTINF:-1 group-title="卫视频道",东南卫视
+http://39.134.67.108/PLTV/88888888/224/3221225950/1.m3u8
+#EXTINF:-1 group-title="卫视频道",东南卫视
+http://[2409:8087:2001:20:2800:0:df6e:eb0a]/wh7f454c46tw2900649569_-743777193/ott.mobaibox.com/PLTV/3/224/3221227670/index.m3u8?icpid=3&RTS=1669701501&from=40&popid=40&hms_devid=2038&prioritypopid=40&vqe=3
 #EXTINF:-1 group-title="卫视频道",东南卫视
 http://222.86.13.51:9999/rtp/235.254.198.129:7980
 #EXTINF:-1 group-title="卫视频道",东南卫视
@@ -3880,6 +3882,8 @@ http://[2409:8087:74f0:22::4]:6610/270000001128/9900000519/index.m3u8?channel-id
 #EXTINF:-1 group-title="卫视频道",东南卫视
 http://117.72.68.25:9930/fujian.php?id=5
 #EXTINF:-1 group-title="卫视频道",安徽卫视
+http://gmxw.7766.org:808/hls/40/index.m3u8
+#EXTINF:-1 group-title="卫视频道",安徽卫视
 rtp://239.3.1.211:8064
 #EXTINF:-1 group-title="卫视频道",安徽卫视
 http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226943/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7E0QmKQ_slRCwvVVUUfxPVbw%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND
@@ -3900,12 +3904,6 @@ http://kkk.888.3116598.xyz/api.php?n=tttt&id=xOh7si&tk=FgM0vQMejxvG
 #EXTINF:-1 group-title="卫视频道",安徽卫视
 http://kkk.888.3116598.xyz/api.php?n=tttt&id=CRZX5H&tk=FgM0vQMejxvG
 #EXTINF:-1 group-title="卫视频道",安徽卫视
-http://39.134.67.108/PLTV/88888888/224/3221225925/1.m3u8
-#EXTINF:-1 group-title="卫视频道",安徽卫视
-http://ott.mobaibox.com/PLTV/3/224/3221227558/index.m3u8
-#EXTINF:-1 group-title="卫视频道",安徽卫视
-http://[2409:8087:2001:20:2800:0:df6e:eb12]/wh7f454c46tw2802330256_375747539/ott.mobaibox.com/PLTV/3/224/3221227558/index.m3u8?icpid=3&RTS=1668597596&from=40&popid=40&hms_devid=2112&prioritypopid=40&vqe=3
-#EXTINF:-1 group-title="卫视频道",安徽卫视
 http://8.134.101.151/anhui
 #EXTINF:-1 group-title="卫视频道",安徽卫视
 http://8.138.7.223/so/tool/live/20261201111447_00022.m3u8
@@ -3913,6 +3911,12 @@ http://8.138.7.223/so/tool/live/20261201111447_00022.m3u8
 http://8.138.7.223/so/tool/live/20261108082039_00001.m3u8
 #EXTINF:-1 group-title="卫视频道",安徽卫视
 http://120.76.248.139/live/bfgd/4200000096.m3u8
+#EXTINF:-1 group-title="卫视频道",安徽卫视
+http://39.134.67.108/PLTV/88888888/224/3221225925/1.m3u8
+#EXTINF:-1 group-title="卫视频道",安徽卫视
+http://ott.mobaibox.com/PLTV/3/224/3221227558/index.m3u8
+#EXTINF:-1 group-title="卫视频道",安徽卫视
+http://[2409:8087:2001:20:2800:0:df6e:eb12]/wh7f454c46tw2802330256_375747539/ott.mobaibox.com/PLTV/3/224/3221227558/index.m3u8?icpid=3&RTS=1668597596&from=40&popid=40&hms_devid=2112&prioritypopid=40&vqe=3
 #EXTINF:-1 group-title="卫视频道",安徽卫视
 http://222.86.13.51:9999/rtp/235.254.198.65:1536
 #EXTINF:-1 group-title="卫视频道",安徽卫视
@@ -3986,6 +3990,12 @@ http://kkk.888.3116598.xyz/api.php?n=tttt&id=TDnxiK&tk=FgM0vQMejxvG
 #EXTINF:-1 group-title="卫视频道",山东卫视
 http://kkk.888.3116598.xyz/api.php?n=tttt&id=3Ios8Z&tk=FgM0vQMejxvG
 #EXTINF:-1 group-title="卫视频道",山东卫视
+http://8.134.101.151/shandong
+#EXTINF:-1 group-title="卫视频道",山东卫视
+http://8.138.7.223/so/tool/live/20261201111447_00025.m3u8
+#EXTINF:-1 group-title="卫视频道",山东卫视
+http://120.76.248.139/live/bfgd/4200000099.m3u8
+#EXTINF:-1 group-title="卫视频道",山东卫视
 http://39.134.67.108/PLTV/88888888/224/3221225952/1.m3u8
 #EXTINF:-1 group-title="卫视频道",山东卫视
 http://39.134.65.141/PLTV/88888888/224/3221225952/1.m3u8
@@ -3993,12 +4003,6 @@ http://39.134.65.141/PLTV/88888888/224/3221225952/1.m3u8
 http://ott.mobaibox.com/PLTV/3/224/3221227517/index.m3u8
 #EXTINF:-1 group-title="卫视频道",山东卫视
 http://[2409:8087:2001:20:2800:0:df6e:eb10]/wh7f454c46tw2848465480_1677095697/ott.mobaibox.com/PLTV/3/224/3221227517/index.m3u8?icpid=3&RTS=1668597642&from=40&popid=40&hms_devid=2110&prioritypopid=40&vqe=3
-#EXTINF:-1 group-title="卫视频道",山东卫视
-http://8.134.101.151/shandong
-#EXTINF:-1 group-title="卫视频道",山东卫视
-http://8.138.7.223/so/tool/live/20261201111447_00025.m3u8
-#EXTINF:-1 group-title="卫视频道",山东卫视
-http://120.76.248.139/live/bfgd/4200000099.m3u8
 #EXTINF:-1 group-title="卫视频道",山东卫视
 http://222.86.13.51:9999/rtp/235.254.198.69:1552
 #EXTINF:-1 group-title="卫视频道",山东卫视
@@ -4050,9 +4054,9 @@ http://112.235.200.120:9901/tsfile/live/0131_1.m3u8?key=txiptv&playlive=1&authid
 #EXTINF:-1 group-title="卫视频道",山东卫视
 http://[2409:8087:74f0:22::5]:6410/270000001128/9900000527/index.m3u8?channel-id=newtv&livemode=4&Contentid=9900000527
 #EXTINF:-1 group-title="卫视频道",天津卫视
-rtp://239.3.1.141:1234
-#EXTINF:-1 group-title="卫视频道",天津卫视
 http://222.169.85.8:9901/tsfile/live/0135_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="卫视频道",天津卫视
+rtp://239.3.1.141:1234
 #EXTINF:-1 group-title="卫视频道",天津卫视
 http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226954/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7Eaf3wyULP1h575eM_4ByMDg%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND
 #EXTINF:-1 group-title="卫视频道",天津卫视
@@ -4074,12 +4078,6 @@ http://kkk.888.3116598.xyz/api.php?n=tttt&id=B15m1u&tk=FgM0vQMejxvG
 #EXTINF:-1 group-title="卫视频道",天津卫视
 http://kkk.888.3116598.xyz/api.php?n=tttt&id=SF66Ja&tk=FgM0vQMejxvG
 #EXTINF:-1 group-title="卫视频道",天津卫视
-http://39.134.67.108/PLTV/88888888/224/3221225972/1.m3u8
-#EXTINF:-1 group-title="卫视频道",天津卫视
-http://ott.mobaibox.com/PLTV/3/224/3221227488/index.m3u8
-#EXTINF:-1 group-title="卫视频道",天津卫视
-http://[2409:8087:2001:20:2800:0:df6e:eb11]/wh7f454c46tw2730715388_788631706/ott.mobaibox.com/PLTV/3/224/3221227488/index.m3u8?icpid=3&RTS=1668597525&from=40&popid=40&hms_devid=2110&prioritypopid=40&vqe=3
-#EXTINF:-1 group-title="卫视频道",天津卫视
 http://8.134.101.151/tianjin
 #EXTINF:-1 group-title="卫视频道",天津卫视
 http://8.138.7.223/so/tool/live/20261205082241_00018.m3u8
@@ -4087,6 +4085,12 @@ http://8.138.7.223/so/tool/live/20261205082241_00018.m3u8
 http://8.138.7.223/so/tool/live/20261201111447_00017.m3u8
 #EXTINF:-1 group-title="卫视频道",天津卫视
 http://120.76.248.139/live/bfgd/4200000084.m3u8
+#EXTINF:-1 group-title="卫视频道",天津卫视
+http://39.134.67.108/PLTV/88888888/224/3221225972/1.m3u8
+#EXTINF:-1 group-title="卫视频道",天津卫视
+http://ott.mobaibox.com/PLTV/3/224/3221227488/index.m3u8
+#EXTINF:-1 group-title="卫视频道",天津卫视
+http://[2409:8087:2001:20:2800:0:df6e:eb11]/wh7f454c46tw2730715388_788631706/ott.mobaibox.com/PLTV/3/224/3221227488/index.m3u8?icpid=3&RTS=1668597525&from=40&popid=40&hms_devid=2110&prioritypopid=40&vqe=3
 #EXTINF:-1 group-title="卫视频道",天津卫视
 http://222.86.13.51:9999/rtp/235.254.198.67:1544
 #EXTINF:-1 group-title="卫视频道",天津卫视
@@ -4138,11 +4142,11 @@ http://live.aishang.ctlcdn.com/00000110240136_1/playlist.m3u8?CONTENTID=00000110
 #EXTINF:-1 group-title="卫视频道",天津卫视
 http://[2409:8087:74f0:22::6]:6410/270000001128/9900000530/index.m3u8?channel-id=newtv&livemode=4&Contentid=9900000530
 #EXTINF:-1 group-title="卫视频道",广东卫视
-rtp://239.3.1.27:2000
-#EXTINF:-1 group-title="卫视频道",广东卫视
 https://txmov2.a.kwimgs.com/upic/2023/01/26/09/BMjAyMzAxMjYwOTE3NDVfNzM5MzQzNzIyXzk0NjI1OTUwNTA3XzBfMw==_b_B81ddda927d33445d544befd008e60109.mp4
 #EXTINF:-1 group-title="卫视频道",广东卫视
 http://222.169.85.8:9901/tsfile/live/0125_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="卫视频道",广东卫视
+rtp://239.3.1.27:2000
 #EXTINF:-1 group-title="卫视频道",广东卫视
 http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226961/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7E2MGyx659D_aaDPP0qt3NgA%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND
 #EXTINF:-1 group-title="卫视频道",广东卫视
@@ -4166,14 +4170,6 @@ http://kkk.888.3116598.xyz/api.php?n=tttt&id=2fFegu&tk=FgM0vQMejxvG
 #EXTINF:-1 group-title="卫视频道",广东卫视
 http://kkk.888.3116598.xyz/api.php?n=tttt&id=cxpWx5&tk=FgM0vQMejxvG
 #EXTINF:-1 group-title="卫视频道",广东卫视
-http://106.52.196.79/TV/mui.php?id=gdws
-#EXTINF:-1 group-title="卫视频道",广东卫视
-http://39.134.67.108/PLTV/88888888/224/3221225966/1.m3u8
-#EXTINF:-1 group-title="卫视频道",广东卫视
-http://ott.mobaibox.com/PLTV/1/224/3221227476/index.m3u8
-#EXTINF:-1 group-title="卫视频道",广东卫视
-http://[2409:8087:2001:20:2800:0:df6e:eb03]/wh7f454c46tw2917484419_-1632335828/ott.mobaibox.com/PLTV/3/224/3221227476/index.m3u8?icpid=3&RTS=1668597711&from=40&popid=40&hms_devid=2039&prioritypopid=40&vqe=3
-#EXTINF:-1 group-title="卫视频道",广东卫视
 http://8.134.101.151/guangdong
 #EXTINF:-1 group-title="卫视频道",广东卫视
 http://8.138.7.223/so/tool/live/20261201111421_00001.m3u8
@@ -4181,6 +4177,14 @@ http://8.138.7.223/so/tool/live/20261201111421_00001.m3u8
 http://bobohome.ignorelist.com:20247/migu?id=608831231
 #EXTINF:-1 group-title="卫视频道",广东卫视
 http://120.76.248.139/live/bfgd/4200000092.m3u8
+#EXTINF:-1 group-title="卫视频道",广东卫视
+http://106.52.196.79/TV/mui.php?id=gdws
+#EXTINF:-1 group-title="卫视频道",广东卫视
+http://39.134.67.108/PLTV/88888888/224/3221225966/1.m3u8
+#EXTINF:-1 group-title="卫视频道",广东卫视
+http://ott.mobaibox.com/PLTV/1/224/3221227476/index.m3u8
+#EXTINF:-1 group-title="卫视频道",广东卫视
+http://[2409:8087:2001:20:2800:0:df6e:eb03]/wh7f454c46tw2917484419_-1632335828/ott.mobaibox.com/PLTV/3/224/3221227476/index.m3u8?icpid=3&RTS=1668597711&from=40&popid=40&hms_devid=2039&prioritypopid=40&vqe=3
 #EXTINF:-1 group-title="卫视频道",广东卫视
 http://222.86.13.51:9999/rtp/235.254.196.204:1088
 #EXTINF:-1 group-title="卫视频道",广东卫视
@@ -4276,17 +4280,17 @@ http://kkk.888.3116598.xyz/api.php?n=tttt&id=1Qbza4&tk=FgM0vQMejxvG
 #EXTINF:-1 group-title="卫视频道",四川卫视
 http://kkk.888.3116598.xyz/api.php?n=tttt&id=V6DP9L&tk=FgM0vQMejxvG
 #EXTINF:-1 group-title="卫视频道",四川卫视
-http://39.134.67.108/PLTV/88888888/224/3221225970/1.m3u8
-#EXTINF:-1 group-title="卫视频道",四川卫视
-http://ott.mobaibox.com/PLTV/3/224/3221228171/index.m3u8
-#EXTINF:-1 group-title="卫视频道",四川卫视
-http://[2409:8087:2001:20:2800:0:df6e:eb09]/wh7f454c46tw2502717081_11504314/ott.mobaibox.com/PLTV/3/224/3221227556/index.m3u8?icpid=3&RTS=1669701103&from=40&popid=40&hms_devid=2037&prioritypopid=40&vqe=3
-#EXTINF:-1 group-title="卫视频道",四川卫视
 http://8.134.101.151/sichuan
 #EXTINF:-1 group-title="卫视频道",四川卫视
 http://8.138.7.223/so/tool/live/20261201111421_00005.m3u8
 #EXTINF:-1 group-title="卫视频道",四川卫视
 http://120.76.248.139/live/bfgd/4200000103.m3u8
+#EXTINF:-1 group-title="卫视频道",四川卫视
+http://39.134.67.108/PLTV/88888888/224/3221225970/1.m3u8
+#EXTINF:-1 group-title="卫视频道",四川卫视
+http://ott.mobaibox.com/PLTV/3/224/3221228171/index.m3u8
+#EXTINF:-1 group-title="卫视频道",四川卫视
+http://[2409:8087:2001:20:2800:0:df6e:eb09]/wh7f454c46tw2502717081_11504314/ott.mobaibox.com/PLTV/3/224/3221227556/index.m3u8?icpid=3&RTS=1669701103&from=40&popid=40&hms_devid=2037&prioritypopid=40&vqe=3
 #EXTINF:-1 group-title="卫视频道",四川卫视
 http://222.86.13.51:9999/rtp/235.254.198.175:7980
 #EXTINF:-1 group-title="卫视频道",四川卫视
@@ -4348,14 +4352,6 @@ http://kkk.888.3116598.xyz/api.php?n=tttt&id=I0Jbf2&tk=FgM0vQMejxvG
 #EXTINF:-1 group-title="卫视频道",辽宁卫视
 http://kkk.888.3116598.xyz/api.php?n=tttt&id=TY9h2p&tk=FgM0vQMejxvG
 #EXTINF:-1 group-title="卫视频道",辽宁卫视
-http://dassby.qqff.top:99/live/辽宁卫视高清/index.m3u8
-#EXTINF:-1 group-title="卫视频道",辽宁卫视
-http://36.129.58.53:8008/paiptv/LNWS.m3u8
-#EXTINF:-1 group-title="卫视频道",辽宁卫视
-http://ott.mobaibox.com/PLTV/3/224/3221227485/index.m3u8
-#EXTINF:-1 group-title="卫视频道",辽宁卫视
-http://[2409:8087:2001:20:2800:0:df6e:eb16]/wh7f454c46tw3102310989_-1844874138/ott.mobaibox.com/PLTV/3/224/3221227485/index.m3u8?icpid=3&RTS=1668597896&from=40&popid=40&hms_devid=2114&prioritypopid=40&vqe=3
-#EXTINF:-1 group-title="卫视频道",辽宁卫视
 http://8.134.101.151/liaoning
 #EXTINF:-1 group-title="卫视频道",辽宁卫视
 http://8.138.7.223/so/tool/live/20261201111447_00018.m3u8
@@ -4363,6 +4359,14 @@ http://8.138.7.223/so/tool/live/20261201111447_00018.m3u8
 http://bobohome.ignorelist.com:20247/migu?id=630291707
 #EXTINF:-1 group-title="卫视频道",辽宁卫视
 http://120.76.248.139/live/bfgd/4200000058.m3u8
+#EXTINF:-1 group-title="卫视频道",辽宁卫视
+http://dassby.qqff.top:99/live/辽宁卫视高清/index.m3u8
+#EXTINF:-1 group-title="卫视频道",辽宁卫视
+http://36.129.58.53:8008/paiptv/LNWS.m3u8
+#EXTINF:-1 group-title="卫视频道",辽宁卫视
+http://ott.mobaibox.com/PLTV/3/224/3221227485/index.m3u8
+#EXTINF:-1 group-title="卫视频道",辽宁卫视
+http://[2409:8087:2001:20:2800:0:df6e:eb16]/wh7f454c46tw3102310989_-1844874138/ott.mobaibox.com/PLTV/3/224/3221227485/index.m3u8?icpid=3&RTS=1668597896&from=40&popid=40&hms_devid=2114&prioritypopid=40&vqe=3
 #EXTINF:-1 group-title="卫视频道",辽宁卫视
 http://222.86.13.51:9999/rtp/235.254.198.68:1548
 #EXTINF:-1 group-title="卫视频道",辽宁卫视
@@ -4438,14 +4442,6 @@ http://kkk.888.3116598.xyz/api.php?n=tttt&id=aOa22P&tk=FgM0vQMejxvG
 #EXTINF:-1 group-title="卫视频道",湖北卫视
 http://kkk.888.3116598.xyz/api.php?n=tttt&id=iT0V1o&tk=FgM0vQMejxvG
 #EXTINF:-1 group-title="卫视频道",湖北卫视
-http://39.134.67.108/PLTV/88888888/224/3221225975/1.m3u8
-#EXTINF:-1 group-title="卫视频道",湖北卫视
-http://39.134.65.162/PLTV/88888888/224/3221225569/1.m3u8
-#EXTINF:-1 group-title="卫视频道",湖北卫视
-http://ott.mobaibox.com/PLTV/3/224/3221227479/index.m3u8
-#EXTINF:-1 group-title="卫视频道",湖北卫视
-http://[2409:8087:2001:20:2800:0:df6e:eb11]/wh7f454c46tw3059146177_-1525708880/ott.mobaibox.com/PLTV/3/224/3221227479/index.m3u8?icpid=3&RTS=1668597853&from=40&popid=40&hms_devid=2110&prioritypopid=40&vqe=3
-#EXTINF:-1 group-title="卫视频道",湖北卫视
 http://8.134.101.151/hubei
 #EXTINF:-1 group-title="卫视频道",湖北卫视
 http://8.138.7.223/so/tool/live/20261205082241_00005.m3u8
@@ -4455,6 +4451,14 @@ http://8.138.7.223/so/tool/live/20261201111447_00028.m3u8
 http://bobohome.ignorelist.com:20247/migu?id=947472496
 #EXTINF:-1 group-title="卫视频道",湖北卫视
 http://120.76.248.139/live/bfgd/4200000102.m3u8
+#EXTINF:-1 group-title="卫视频道",湖北卫视
+http://39.134.67.108/PLTV/88888888/224/3221225975/1.m3u8
+#EXTINF:-1 group-title="卫视频道",湖北卫视
+http://39.134.65.162/PLTV/88888888/224/3221225569/1.m3u8
+#EXTINF:-1 group-title="卫视频道",湖北卫视
+http://ott.mobaibox.com/PLTV/3/224/3221227479/index.m3u8
+#EXTINF:-1 group-title="卫视频道",湖北卫视
+http://[2409:8087:2001:20:2800:0:df6e:eb11]/wh7f454c46tw3059146177_-1525708880/ott.mobaibox.com/PLTV/3/224/3221227479/index.m3u8?icpid=3&RTS=1668597853&from=40&popid=40&hms_devid=2110&prioritypopid=40&vqe=3
 #EXTINF:-1 group-title="卫视频道",湖北卫视
 http://222.86.13.51:9999/rtp/235.254.198.72:1564
 #EXTINF:-1 group-title="卫视频道",湖北卫视
@@ -4506,6 +4510,8 @@ http://live.aishang.ctlcdn.com/00000110240135_1/playlist.m3u8?CONTENTID=00000110
 #EXTINF:-1 group-title="卫视频道",湖北卫视
 http://[2409:8087:74f0:22::5]:6410/270000001128/9900000522/index.m3u8?channel-id=newtv&livemode=4&Contentid=9900000522
 #EXTINF:-1 group-title="卫视频道",深圳卫视
+http://gmxw.7766.org:808/hls/45/index.m3u8
+#EXTINF:-1 group-title="卫视频道",深圳卫视
 rtp://239.3.1.28:2000
 #EXTINF:-1 group-title="卫视频道",深圳卫视
 http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226959/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7EGrVNEZREjuNVKiTJo2mtwg%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND
@@ -4528,6 +4534,10 @@ http://kkk.888.3116598.xyz/api.php?n=tttt&id=ncZXax&tk=FgM0vQMejxvG
 #EXTINF:-1 group-title="卫视频道",深圳卫视
 http://kkk.888.3116598.xyz/api.php?n=tttt&id=PBqrPY&tk=FgM0vQMejxvG
 #EXTINF:-1 group-title="卫视频道",深圳卫视
+http://8.134.101.151/shenzhen
+#EXTINF:-1 group-title="卫视频道",深圳卫视
+http://8.138.7.223/so/tool/live/20261201111421_00002.m3u8
+#EXTINF:-1 group-title="卫视频道",深圳卫视
 http://39.134.67.108/PLTV/88888888/224/3221225943/1.m3u8
 #EXTINF:-1 group-title="卫视频道",深圳卫视
 https://livepull-tcyzb.sztv.com.cn/live/szweishi01.m3u8
@@ -4535,10 +4545,6 @@ https://livepull-tcyzb.sztv.com.cn/live/szweishi01.m3u8
 http://ott.mobaibox.com/PLTV/3/224/3221227555/index.m3u8
 #EXTINF:-1 group-title="卫视频道",深圳卫视
 http://[2409:8087:2001:20:2800:0:df6e:eb11]/wh7f454c46tw3025923625_628894334/ott.mobaibox.com/PLTV/3/224/3221227555/index.m3u8?icpid=3&RTS=1668597820&from=40&popid=40&hms_devid=2110&prioritypopid=40&vqe=3
-#EXTINF:-1 group-title="卫视频道",深圳卫视
-http://8.134.101.151/shenzhen
-#EXTINF:-1 group-title="卫视频道",深圳卫视
-http://8.138.7.223/so/tool/live/20261201111421_00002.m3u8
 #EXTINF:-1 group-title="卫视频道",深圳卫视
 http://222.86.13.51:9999/rtp/235.254.198.71:1560
 #EXTINF:-1 group-title="卫视频道",深圳卫视
@@ -4624,12 +4630,6 @@ http://kkk.888.3116598.xyz/api.php?n=tttt&id=XglESm&tk=FgM0vQMejxvG
 #EXTINF:-1 group-title="卫视频道",重庆卫视
 http://kkk.888.3116598.xyz/api.php?n=tttt&id=5dIFYI&tk=FgM0vQMejxvG
 #EXTINF:-1 group-title="卫视频道",重庆卫视
-http://39.134.67.108/PLTV/88888888/224/3221225963/1.m3u8
-#EXTINF:-1 group-title="卫视频道",重庆卫视
-http://ott.mobaibox.com/PLTV/3/224/3221228133/index.m3u8
-#EXTINF:-1 group-title="卫视频道",重庆卫视
-http://[2409:8087:2001:20:2800:0:df6e:eb09]/wh7f454c46tw2787424866_142914197/ott.mobaibox.com/PLTV/3/224/3221228133/index.m3u8?icpid=3&RTS=1669701388&from=40&popid=40&hms_devid=2037&prioritypopid=40&vqe=3
-#EXTINF:-1 group-title="卫视频道",重庆卫视
 http://8.134.101.151/chongqing
 #EXTINF:-1 group-title="卫视频道",重庆卫视
 http://8.138.7.223/so/tool/live/20261201111421_00006.m3u8
@@ -4637,6 +4637,12 @@ http://8.138.7.223/so/tool/live/20261201111421_00006.m3u8
 http://bobohome.ignorelist.com:20247/migu?id=738910914
 #EXTINF:-1 group-title="卫视频道",重庆卫视
 http://120.76.248.139/live/bfgd/4200000107.m3u8
+#EXTINF:-1 group-title="卫视频道",重庆卫视
+http://39.134.67.108/PLTV/88888888/224/3221225963/1.m3u8
+#EXTINF:-1 group-title="卫视频道",重庆卫视
+http://ott.mobaibox.com/PLTV/3/224/3221228133/index.m3u8
+#EXTINF:-1 group-title="卫视频道",重庆卫视
+http://[2409:8087:2001:20:2800:0:df6e:eb09]/wh7f454c46tw2787424866_142914197/ott.mobaibox.com/PLTV/3/224/3221228133/index.m3u8?icpid=3&RTS=1669701388&from=40&popid=40&hms_devid=2037&prioritypopid=40&vqe=3
 #EXTINF:-1 group-title="卫视频道",重庆卫视
 http://222.86.13.51:9999/rtp/235.254.196.249:1268
 #EXTINF:-1 group-title="卫视频道",重庆卫视
@@ -4698,17 +4704,17 @@ http://kkk.888.3116598.xyz/api.php?n=tttt&id=pPw86g&tk=FgM0vQMejxvG
 #EXTINF:-1 group-title="卫视频道",广西卫视
 http://kkk.888.3116598.xyz/api.php?n=tttt&id=vXMfJ3&tk=FgM0vQMejxvG
 #EXTINF:-1 group-title="卫视频道",广西卫视
-http://39.134.67.108/PLTV/88888888/224/3221226024/1.m3u8
-#EXTINF:-1 group-title="卫视频道",广西卫视
-http://ott.mobaibox.com/PLTV/3/224/3221228183/index.m3u8
-#EXTINF:-1 group-title="卫视频道",广西卫视
-http://[2409:8087:2001:20:2800:0:df6e:eb05]/wh7f454c46tw2325655923_1638953995/ott.mobaibox.com/PLTV/3/224/3221228183/index.m3u8?icpid=3&RTS=1669700926&from=40&popid=40&hms_devid=2041&prioritypopid=40&vqe=3
-#EXTINF:-1 group-title="卫视频道",广西卫视
 http://8.134.101.151/guangxi
 #EXTINF:-1 group-title="卫视频道",广西卫视
 http://8.138.7.223/so/tool/live/20261201111421_00015.m3u8
 #EXTINF:-1 group-title="卫视频道",广西卫视
 http://120.76.248.139/live/bfgd/4200000116.m3u8
+#EXTINF:-1 group-title="卫视频道",广西卫视
+http://39.134.67.108/PLTV/88888888/224/3221226024/1.m3u8
+#EXTINF:-1 group-title="卫视频道",广西卫视
+http://ott.mobaibox.com/PLTV/3/224/3221228183/index.m3u8
+#EXTINF:-1 group-title="卫视频道",广西卫视
+http://[2409:8087:2001:20:2800:0:df6e:eb05]/wh7f454c46tw2325655923_1638953995/ott.mobaibox.com/PLTV/3/224/3221228183/index.m3u8?icpid=3&RTS=1669700926&from=40&popid=40&hms_devid=2041&prioritypopid=40&vqe=3
 #EXTINF:-1 group-title="卫视频道",广西卫视
 http://222.86.13.51:9999/rtp/235.254.198.38:1428
 #EXTINF:-1 group-title="卫视频道",广西卫视
@@ -4768,14 +4774,6 @@ http://kkk.888.3116598.xyz/api.php?n=tttt&id=45a7ux&tk=FgM0vQMejxvG
 #EXTINF:-1 group-title="卫视频道",海南卫视
 http://kkk.888.3116598.xyz/api.php?n=tttt&id=U3zBg1&tk=FgM0vQMejxvG
 #EXTINF:-1 group-title="卫视频道",海南卫视
-http://39.134.67.108/PLTV/88888888/224/3221226026/1.m3u8
-#EXTINF:-1 group-title="卫视频道",海南卫视
-http://nn.7x9d.cn/地方台8563/海南.php?id=hnws
-#EXTINF:-1 group-title="卫视频道",海南卫视
-http://ott.mobaibox.com/PLTV/3/224/3221228139/index.m3u8
-#EXTINF:-1 group-title="卫视频道",海南卫视
-http://[2409:8087:2001:20:2800:0:df6e:eb08]/wh7f454c46tw2843123663_1489055229/ott.mobaibox.com/PLTV/3/224/3221228139/index.m3u8?icpid=3&RTS=1669701444&from=40&popid=40&hms_devid=2037&prioritypopid=40&vqe=3
-#EXTINF:-1 group-title="卫视频道",海南卫视
 http://8.134.101.151/hainan
 #EXTINF:-1 group-title="卫视频道",海南卫视
 http://8.138.7.223/so/tool/live/20261205082241_00007.m3u8
@@ -4785,6 +4783,14 @@ http://8.138.7.223/so/tool/live/20261201111421_00009.m3u8
 http://bobohome.ignorelist.com:20247/migu?id=947472502
 #EXTINF:-1 group-title="卫视频道",海南卫视
 http://120.76.248.139/live/bfgd/4200000473.m3u8
+#EXTINF:-1 group-title="卫视频道",海南卫视
+http://39.134.67.108/PLTV/88888888/224/3221226026/1.m3u8
+#EXTINF:-1 group-title="卫视频道",海南卫视
+http://nn.7x9d.cn/地方台8563/海南.php?id=hnws
+#EXTINF:-1 group-title="卫视频道",海南卫视
+http://ott.mobaibox.com/PLTV/3/224/3221228139/index.m3u8
+#EXTINF:-1 group-title="卫视频道",海南卫视
+http://[2409:8087:2001:20:2800:0:df6e:eb08]/wh7f454c46tw2843123663_1489055229/ott.mobaibox.com/PLTV/3/224/3221228139/index.m3u8?icpid=3&RTS=1669701444&from=40&popid=40&hms_devid=2037&prioritypopid=40&vqe=3
 #EXTINF:-1 group-title="卫视频道",海南卫视
 http://222.86.13.51:9999/rtp/235.254.198.44:1452
 #EXTINF:-1 group-title="卫视频道",海南卫视
@@ -4844,12 +4850,6 @@ http://kkk.888.3116598.xyz/api.php?n=tttt&id=U0HQX5&tk=FgM0vQMejxvG
 #EXTINF:-1 group-title="卫视频道",吉林卫视
 http://kkk.888.3116598.xyz/api.php?n=tttt&id=sh6RLU&tk=FgM0vQMejxvG
 #EXTINF:-1 group-title="卫视频道",吉林卫视
-http://39.134.67.108/PLTV/88888888/224/3221226013/1.m3u8
-#EXTINF:-1 group-title="卫视频道",吉林卫视
-http://ott.mobaibox.com/PLTV/3/224/3221228130/index.m3u8
-#EXTINF:-1 group-title="卫视频道",吉林卫视
-http://[2409:8087:2001:20:2800:0:df6e:eb03]/wh7f454c46tw1874077489_789689702/ott.mobaibox.com/PLTV/3/224/3221228130/index.m3u8?icpid=3&RTS=1669700475&from=40&popid=40&hms_devid=2039&prioritypopid=40&vqe=3
-#EXTINF:-1 group-title="卫视频道",吉林卫视
 http://8.134.101.151/jilin
 #EXTINF:-1 group-title="卫视频道",吉林卫视
 http://8.138.7.223/so/tool/live/20261205082241_00001.m3u8
@@ -4859,6 +4859,12 @@ http://8.138.7.223/so/tool/live/20261201111447_00027.m3u8
 http://bobohome.ignorelist.com:20247/migu?id=947472500
 #EXTINF:-1 group-title="卫视频道",吉林卫视
 http://120.76.248.139/live/bfgd/4200000097.m3u8
+#EXTINF:-1 group-title="卫视频道",吉林卫视
+http://39.134.67.108/PLTV/88888888/224/3221226013/1.m3u8
+#EXTINF:-1 group-title="卫视频道",吉林卫视
+http://ott.mobaibox.com/PLTV/3/224/3221228130/index.m3u8
+#EXTINF:-1 group-title="卫视频道",吉林卫视
+http://[2409:8087:2001:20:2800:0:df6e:eb03]/wh7f454c46tw1874077489_789689702/ott.mobaibox.com/PLTV/3/224/3221228130/index.m3u8?icpid=3&RTS=1669700475&from=40&popid=40&hms_devid=2039&prioritypopid=40&vqe=3
 #EXTINF:-1 group-title="卫视频道",吉林卫视
 http://222.86.13.51:9999/rtp/235.254.198.39:1432
 #EXTINF:-1 group-title="卫视频道",吉林卫视
@@ -4900,9 +4906,9 @@ http://live.aishang.ctlcdn.com/00000110240399_1/playlist.m3u8?CONTENTID=00000110
 #EXTINF:-1 group-title="卫视频道",吉林卫视
 http://[2409:8087:74f0:22::5]:6410/270000001128/9900000030/index.m3u8?channel-id=newtv&livemode=4&Contentid=9900000030
 #EXTINF:-1 group-title="卫视频道",江西卫视
-rtp://239.3.1.123:8164
-#EXTINF:-1 group-title="卫视频道",江西卫视
 http://112.27.5.218:9901/tsfile/live/faacts/0138_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="卫视频道",江西卫视
+rtp://239.3.1.123:8164
 #EXTINF:-1 group-title="卫视频道",江西卫视
 http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226956/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7Ei6ZIpVizXlewg-YfGvH8dA%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND
 #EXTINF:-1 group-title="卫视频道",江西卫视
@@ -4926,14 +4932,6 @@ http://kkk.888.3116598.xyz/api.php?n=tttt&id=Tcp77w&tk=FgM0vQMejxvG
 #EXTINF:-1 group-title="卫视频道",江西卫视
 http://kkk.888.3116598.xyz/api.php?n=tttt&id=8l9CES&tk=FgM0vQMejxvG
 #EXTINF:-1 group-title="卫视频道",江西卫视
-http://106.52.196.79/TV/mui.php?id=jxws
-#EXTINF:-1 group-title="卫视频道",江西卫视
-http://39.134.67.108/PLTV/88888888/224/3221225935/1.m3u8
-#EXTINF:-1 group-title="卫视频道",江西卫视
-http://ott.mobaibox.com/PLTV/3/224/3221228109/index.m3u8
-#EXTINF:-1 group-title="卫视频道",江西卫视
-http://[2409:8087:2001:20:2800:0:df6e:eb17]/wh7f454c46tw1965546073_-1364170119/ott.mobaibox.com/PLTV/3/224/3221228109/index.m3u8?icpid=3&RTS=1669700566&from=40&popid=40&hms_devid=2114&prioritypopid=40&vqe=3
-#EXTINF:-1 group-title="卫视频道",江西卫视
 http://8.134.101.151/jiangxi
 #EXTINF:-1 group-title="卫视频道",江西卫视
 http://8.138.7.223/so/tool/live/20261205082241_00003.m3u8
@@ -4943,6 +4941,14 @@ http://8.138.7.223/so/tool/live/20261201111421_00004.m3u8
 http://bobohome.ignorelist.com:20247/migu?id=783847495
 #EXTINF:-1 group-title="卫视频道",江西卫视
 http://120.76.248.139/live/bfgd/4200000098.m3u8
+#EXTINF:-1 group-title="卫视频道",江西卫视
+http://106.52.196.79/TV/mui.php?id=jxws
+#EXTINF:-1 group-title="卫视频道",江西卫视
+http://39.134.67.108/PLTV/88888888/224/3221225935/1.m3u8
+#EXTINF:-1 group-title="卫视频道",江西卫视
+http://ott.mobaibox.com/PLTV/3/224/3221228109/index.m3u8
+#EXTINF:-1 group-title="卫视频道",江西卫视
+http://[2409:8087:2001:20:2800:0:df6e:eb17]/wh7f454c46tw1965546073_-1364170119/ott.mobaibox.com/PLTV/3/224/3221228109/index.m3u8?icpid=3&RTS=1669700566&from=40&popid=40&hms_devid=2114&prioritypopid=40&vqe=3
 #EXTINF:-1 group-title="卫视频道",江西卫视
 http://222.86.13.51:9999/rtp/235.254.198.29:1392
 #EXTINF:-1 group-title="卫视频道",江西卫视
@@ -4990,9 +4996,9 @@ http://live.aishang.ctlcdn.com/00000110240398_1/playlist.m3u8?CONTENTID=00000110
 #EXTINF:-1 group-title="卫视频道",江西卫视
 http://[2409:8087:74f0:22::4]:6610/270000001128/9900000525/index.m3u8?channel-id=newtv&livemode=4&Contentid=9900000525
 #EXTINF:-1 group-title="卫视频道",黑龙江卫视
-rtp://239.3.1.133:8016
-#EXTINF:-1 group-title="卫视频道",黑龙江卫视
 https://idclive.hljtv.com:4430/live/hljws_own.m3u8
+#EXTINF:-1 group-title="卫视频道",黑龙江卫视
+rtp://239.3.1.133:8016
 #EXTINF:-1 group-title="卫视频道",黑龙江卫视
 http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226965/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7E7UiKL56-L86ihmTWaZ6csw%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND
 #EXTINF:-1 group-title="卫视频道",黑龙江卫视
@@ -5014,12 +5020,6 @@ http://kkk.888.3116598.xyz/api.php?n=tttt&id=YG3BDA&tk=FgM0vQMejxvG
 #EXTINF:-1 group-title="卫视频道",黑龙江卫视
 http://kkk.888.3116598.xyz/api.php?n=tttt&id=ZdSvAH&tk=FgM0vQMejxvG
 #EXTINF:-1 group-title="卫视频道",黑龙江卫视
-http://39.134.67.108/PLTV/88888888/224/3221225994/1.m3u8
-#EXTINF:-1 group-title="卫视频道",黑龙江卫视
-http://ott.mobaibox.com/PLTV/3/224/3221227514/index.m3u8
-#EXTINF:-1 group-title="卫视频道",黑龙江卫视
-http://[2409:8087:2001:20:2800:0:df6e:eb17]/wh7f454c46tw3143044227_-926148572/ott.mobaibox.com/PLTV/3/224/3221227514/index.m3u8?icpid=3&RTS=1668597937&from=40&popid=40&hms_devid=2114&prioritypopid=40&vqe=3
-#EXTINF:-1 group-title="卫视频道",黑龙江卫视
 http://8.134.101.151/heilongjiang
 #EXTINF:-1 group-title="卫视频道",黑龙江卫视
 http://8.138.7.223/so/tool/live/20261205082241_00006.m3u8
@@ -5029,6 +5029,12 @@ http://8.138.7.223/so/tool/live/20261201111447_00026.m3u8
 http://bobohome.ignorelist.com:20247/migu?id=738906901
 #EXTINF:-1 group-title="卫视频道",黑龙江卫视
 http://120.76.248.139/live/bfgd/4200000095.m3u8
+#EXTINF:-1 group-title="卫视频道",黑龙江卫视
+http://39.134.67.108/PLTV/88888888/224/3221225994/1.m3u8
+#EXTINF:-1 group-title="卫视频道",黑龙江卫视
+http://ott.mobaibox.com/PLTV/3/224/3221227514/index.m3u8
+#EXTINF:-1 group-title="卫视频道",黑龙江卫视
+http://[2409:8087:2001:20:2800:0:df6e:eb17]/wh7f454c46tw3143044227_-926148572/ott.mobaibox.com/PLTV/3/224/3221227514/index.m3u8?icpid=3&RTS=1668597937&from=40&popid=40&hms_devid=2114&prioritypopid=40&vqe=3
 #EXTINF:-1 group-title="卫视频道",黑龙江卫视
 http://222.86.13.51:9999/rtp/235.254.198.70:1556
 #EXTINF:-1 group-title="卫视频道",黑龙江卫视
@@ -5096,6 +5102,12 @@ http://kkk.888.3116598.xyz/api.php?n=tttt&id=LwqcVx&tk=FgM0vQMejxvG
 #EXTINF:-1 group-title="卫视频道",贵州卫视
 http://kkk.888.3116598.xyz/api.php?n=tttt&id=8F4OUD&tk=FgM0vQMejxvG
 #EXTINF:-1 group-title="卫视频道",贵州卫视
+http://8.134.101.151/guizhou
+#EXTINF:-1 group-title="卫视频道",贵州卫视
+http://8.138.7.223/so/tool/live/20261201111421_00007.m3u8
+#EXTINF:-1 group-title="卫视频道",贵州卫视
+http://120.76.248.139/live/bfgd/4200000101.m3u8
+#EXTINF:-1 group-title="卫视频道",贵州卫视
 http://39.134.67.108/PLTV/88888888/224/3221225974/1.m3u8
 #EXTINF:-1 group-title="卫视频道",贵州卫视
 http://39.134.65.149/PLTV/88888888/224/3221225974/1.m3u8
@@ -5103,12 +5115,6 @@ http://39.134.65.149/PLTV/88888888/224/3221225974/1.m3u8
 http://ott.mobaibox.com/PLTV/3/224/3221228136/index.m3u8
 #EXTINF:-1 group-title="卫视频道",贵州卫视
 http://[2409:8087:2001:20:2800:0:df6e:eb08]/wh7f454c46tw2087544744_109645303/ott.mobaibox.com/PLTV/3/224/3221228136/index.m3u8?icpid=3&RTS=1669700688&from=40&popid=40&hms_devid=2037&prioritypopid=40&vqe=3
-#EXTINF:-1 group-title="卫视频道",贵州卫视
-http://8.134.101.151/guizhou
-#EXTINF:-1 group-title="卫视频道",贵州卫视
-http://8.138.7.223/so/tool/live/20261201111421_00007.m3u8
-#EXTINF:-1 group-title="卫视频道",贵州卫视
-http://120.76.248.139/live/bfgd/4200000101.m3u8
 #EXTINF:-1 group-title="卫视频道",贵州卫视
 http://222.86.13.51:9999/rtp/235.254.198.185:7980
 #EXTINF:-1 group-title="卫视频道",贵州卫视
@@ -5182,12 +5188,6 @@ http://kkk.888.3116598.xyz/api.php?n=tttt&id=3ykVWL&tk=FgM0vQMejxvG
 #EXTINF:-1 group-title="卫视频道",河北卫视
 http://kkk.888.3116598.xyz/api.php?n=tttt&id=c6pNdJ&tk=FgM0vQMejxvG
 #EXTINF:-1 group-title="卫视频道",河北卫视
-http://39.134.67.108/PLTV/88888888/224/3221225961/1.m3u8
-#EXTINF:-1 group-title="卫视频道",河北卫视
-http://ott.mobaibox.com/PLTV/3/224/3221228106/index.m3u8
-#EXTINF:-1 group-title="卫视频道",河北卫视
-http://[2409:8087:2001:20:2800:0:df6e:eb05]/wh7f454c46tw1698524218_988816054/ott.mobaibox.com/PLTV/3/224/3221228106/index.m3u8?icpid=3&RTS=1669700299&from=40&popid=40&hms_devid=2041&prioritypopid=40&vqe=3
-#EXTINF:-1 group-title="卫视频道",河北卫视
 http://8.134.101.151/hebei
 #EXTINF:-1 group-title="卫视频道",河北卫视
 http://8.134.101.151/hebws-2
@@ -5207,6 +5207,12 @@ http://8.138.7.223/so/tool/live/20261104221319_00003.m3u8
 http://bobohome.ignorelist.com:20247/migu?id=962042070
 #EXTINF:-1 group-title="卫视频道",河北卫视
 http://120.76.248.139/live/bfgd/4200000108.m3u8
+#EXTINF:-1 group-title="卫视频道",河北卫视
+http://39.134.67.108/PLTV/88888888/224/3221225961/1.m3u8
+#EXTINF:-1 group-title="卫视频道",河北卫视
+http://ott.mobaibox.com/PLTV/3/224/3221228106/index.m3u8
+#EXTINF:-1 group-title="卫视频道",河北卫视
+http://[2409:8087:2001:20:2800:0:df6e:eb05]/wh7f454c46tw1698524218_988816054/ott.mobaibox.com/PLTV/3/224/3221228106/index.m3u8?icpid=3&RTS=1669700299&from=40&popid=40&hms_devid=2041&prioritypopid=40&vqe=3
 #EXTINF:-1 group-title="卫视频道",河北卫视
 http://222.86.13.51:9999/rtp/235.254.198.184:7980
 #EXTINF:-1 group-title="卫视频道",河北卫视
@@ -5270,12 +5276,6 @@ http://kkk.888.3116598.xyz/api.php?n=tttt&id=UWFO9S&tk=FgM0vQMejxvG
 #EXTINF:-1 group-title="卫视频道",河南卫视
 http://kkk.888.3116598.xyz/api.php?n=tttt&id=rkmch6&tk=FgM0vQMejxvG
 #EXTINF:-1 group-title="卫视频道",河南卫视
-http://106.52.196.79/TV/mui.php?id=hnws
-#EXTINF:-1 group-title="卫视频道",河南卫视
-http://ott.mobaibox.com/PLTV/3/224/3221228221/index.m3u8
-#EXTINF:-1 group-title="卫视频道",河南卫视
-http://[2409:8087:2001:20:2800:0:df6e:eb17]/wh7f454c46tw1784575403_-1712002709/ott.mobaibox.com/PLTV/3/224/3221228221/index.m3u8?icpid=3&RTS=1669700385&from=40&popid=40&hms_devid=2114&prioritypopid=40&vqe=3
-#EXTINF:-1 group-title="卫视频道",河南卫视
 http://8.134.101.151/henan
 #EXTINF:-1 group-title="卫视频道",河南卫视
 http://8.134.101.151/henws-1
@@ -5287,6 +5287,12 @@ http://bobohome.ignorelist.com:20247/migu?id=790187291
 http://120.76.248.139/live/bfgd/4200000339.m3u8
 #EXTINF:-1 group-title="卫视频道",河南卫视
 http://120.76.248.139/live/bfgd/4200000104.m3u8
+#EXTINF:-1 group-title="卫视频道",河南卫视
+http://106.52.196.79/TV/mui.php?id=hnws
+#EXTINF:-1 group-title="卫视频道",河南卫视
+http://ott.mobaibox.com/PLTV/3/224/3221228221/index.m3u8
+#EXTINF:-1 group-title="卫视频道",河南卫视
+http://[2409:8087:2001:20:2800:0:df6e:eb17]/wh7f454c46tw1784575403_-1712002709/ott.mobaibox.com/PLTV/3/224/3221228221/index.m3u8?icpid=3&RTS=1669700385&from=40&popid=40&hms_devid=2114&prioritypopid=40&vqe=3
 #EXTINF:-1 group-title="卫视频道",河南卫视
 http://222.86.13.51:9999/rtp/235.254.198.26:1380
 #EXTINF:-1 group-title="卫视频道",河南卫视
@@ -5334,9 +5340,9 @@ http://live.aishang.ctlcdn.com/00000110240041_1/playlist.m3u8?CONTENTID=00000110
 #EXTINF:-1 group-title="卫视频道",河南卫视
 http://[2409:8087:74f0:22::7]:6410/270000001128/9900000027/index.m3u8?channel-id=newtv&livemode=4&Contentid=9900000027
 #EXTINF:-1 group-title="卫视频道",甘肃卫视
-rtp://239.3.1.201:8180
-#EXTINF:-1 group-title="卫视频道",甘肃卫视
 http://218.13.170.98:9901/tsfile/live/0141_1.m3u8
+#EXTINF:-1 group-title="卫视频道",甘肃卫视
+rtp://239.3.1.201:8180
 #EXTINF:-1 group-title="卫视频道",甘肃卫视
 http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221227020/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7Err-CLugPnTcUinEM8JeySg%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND
 #EXTINF:-1 group-title="卫视频道",甘肃卫视
@@ -5356,10 +5362,6 @@ http://kkk.888.3116598.xyz/api.php?n=tttt&id=BNB8JW&tk=FgM0vQMejxvG
 #EXTINF:-1 group-title="卫视频道",甘肃卫视
 http://kkk.888.3116598.xyz/api.php?n=tttt&id=cytd1L&tk=FgM0vQMejxvG
 #EXTINF:-1 group-title="卫视频道",甘肃卫视
-http://ott.mobaibox.com/PLTV/3/224/3221227568/index.m3u8
-#EXTINF:-1 group-title="卫视频道",甘肃卫视
-http://[2409:8087:2001:20:2800:0:df6e:eb1a]/wh7f454c46tw1400573680_-1979013462/ott.mobaibox.com/PLTV/3/224/3221227568/index.m3u8?icpid=3&RTS=1668600490&from=40&popid=40&hms_devid=2116&prioritypopid=40&vqe=3
-#EXTINF:-1 group-title="卫视频道",甘肃卫视
 http://8.134.101.151/gansu
 #EXTINF:-1 group-title="卫视频道",甘肃卫视
 http://8.138.7.223/so/tool/live/20261201111421_00003.m3u8
@@ -5367,6 +5369,10 @@ http://8.138.7.223/so/tool/live/20261201111421_00003.m3u8
 http://8.138.7.223/so/tool/live/20261108220615_00001.m3u8
 #EXTINF:-1 group-title="卫视频道",甘肃卫视
 http://120.76.248.139/live/bfgd/4200000119.m3u8
+#EXTINF:-1 group-title="卫视频道",甘肃卫视
+http://ott.mobaibox.com/PLTV/3/224/3221227568/index.m3u8
+#EXTINF:-1 group-title="卫视频道",甘肃卫视
+http://[2409:8087:2001:20:2800:0:df6e:eb1a]/wh7f454c46tw1400573680_-1979013462/ott.mobaibox.com/PLTV/3/224/3221227568/index.m3u8?icpid=3&RTS=1668600490&from=40&popid=40&hms_devid=2116&prioritypopid=40&vqe=3
 #EXTINF:-1 group-title="卫视频道",甘肃卫视
 http://222.86.13.51:9999/rtp/235.254.198.48:1468
 #EXTINF:-1 group-title="卫视频道",甘肃卫视
@@ -5408,9 +5414,9 @@ http://live.aishang.ctlcdn.com/00000110240034_1/playlist.m3u8?CONTENTID=00000110
 #EXTINF:-1 group-title="卫视频道",甘肃卫视
 http://[2409:8087:74f0:22::5]:6410/270000001128/9900000023/index.m3u8?channel-id=newtv&livemode=4&Contentid=9900000023
 #EXTINF:-1 group-title="卫视频道",内蒙古卫视
-rtp://239.3.1.204:8224
-#EXTINF:-1 group-title="卫视频道",内蒙古卫视
 http://play1-qk.nmtv.cn/live/1769652018126032.m3u8
+#EXTINF:-1 group-title="卫视频道",内蒙古卫视
+rtp://239.3.1.204:8224
 #EXTINF:-1 group-title="卫视频道",内蒙古卫视
 http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221227018/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7ErN_hoRDwApMKnJqiNHvn9w%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND
 #EXTINF:-1 group-title="卫视频道",内蒙古卫视
@@ -5426,10 +5432,6 @@ http://kkk.888.3116598.xyz/api.php?n=tttt&id=Ekue8f&tk=FgM0vQMejxvG
 #EXTINF:-1 group-title="卫视频道",内蒙古卫视
 http://kkk.888.3116598.xyz/api.php?n=tttt&id=OXAh4A&tk=FgM0vQMejxvG
 #EXTINF:-1 group-title="卫视频道",内蒙古卫视
-https://livestream-bt.nmtv.cn/nmtv/2314general.m3u8?txSecret=35f2dd39972cede5222c6bd2c0efe24b&txTime=77395680
-#EXTINF:-1 group-title="卫视频道",内蒙古卫视
-http://ott.mobaibox.com/PLTV/3/224/3221227557/index.m3u8
-#EXTINF:-1 group-title="卫视频道",内蒙古卫视
 http://8.134.101.151/neimenggu
 #EXTINF:-1 group-title="卫视频道",内蒙古卫视
 http://8.134.101.151/nmgws-1
@@ -5441,6 +5443,10 @@ http://8.138.7.223/so/tool/live/20261201111421_00011.m3u8
 http://8.138.7.223/so/tool/live/20261104221319_00001.m3u8
 #EXTINF:-1 group-title="卫视频道",内蒙古卫视
 http://120.76.248.139/live/bfgd/4200000110.m3u8
+#EXTINF:-1 group-title="卫视频道",内蒙古卫视
+https://livestream-bt.nmtv.cn/nmtv/2314general.m3u8?txSecret=35f2dd39972cede5222c6bd2c0efe24b&txTime=77395680
+#EXTINF:-1 group-title="卫视频道",内蒙古卫视
+http://ott.mobaibox.com/PLTV/3/224/3221227557/index.m3u8
 #EXTINF:-1 group-title="卫视频道",内蒙古卫视
 http://222.86.13.51:9999/rtp/235.254.198.42:1444
 #EXTINF:-1 group-title="卫视频道",内蒙古卫视
@@ -5562,12 +5568,6 @@ http://kkk.888.3116598.xyz/api.php?n=tttt&id=FoqTU6&tk=FgM0vQMejxvG
 #EXTINF:-1 group-title="卫视频道",青海卫视
 http://kkk.888.3116598.xyz/api.php?n=tttt&id=vnmV78&tk=FgM0vQMejxvG
 #EXTINF:-1 group-title="卫视频道",青海卫视
-http://stream.qhbtv.com/qhws/sd/live.m3u8
-#EXTINF:-1 group-title="卫视频道",青海卫视
-http://ott.mobaibox.com/PLTV/3/224/3221227554/index.m3u8
-#EXTINF:-1 group-title="卫视频道",青海卫视
-http://[2409:8087:2001:20:2800:0:df6e:eb1b]/wh7f454c46tw1221605145_-1738716276/ott.mobaibox.com/PLTV/3/224/3221227554/index.m3u8?icpid=3&RTS=1668600311&from=40&popid=40&hms_devid=2116&prioritypopid=40&vqe=3
-#EXTINF:-1 group-title="卫视频道",青海卫视
 http://8.134.101.151/qinghai
 #EXTINF:-1 group-title="卫视频道",青海卫视
 http://8.138.7.223/so/tool/live/20261205082241_00019.m3u8
@@ -5577,6 +5577,12 @@ http://8.138.7.223/so/tool/live/20261201111421_00018.m3u8
 http://bobohome.ignorelist.com:20247/migu?id=947472506
 #EXTINF:-1 group-title="卫视频道",青海卫视
 http://120.76.248.139/live/bfgd/4200000111.m3u8
+#EXTINF:-1 group-title="卫视频道",青海卫视
+http://stream.qhbtv.com/qhws/sd/live.m3u8
+#EXTINF:-1 group-title="卫视频道",青海卫视
+http://ott.mobaibox.com/PLTV/3/224/3221227554/index.m3u8
+#EXTINF:-1 group-title="卫视频道",青海卫视
+http://[2409:8087:2001:20:2800:0:df6e:eb1b]/wh7f454c46tw1221605145_-1738716276/ott.mobaibox.com/PLTV/3/224/3221227554/index.m3u8?icpid=3&RTS=1668600311&from=40&popid=40&hms_devid=2116&prioritypopid=40&vqe=3
 #EXTINF:-1 group-title="卫视频道",青海卫视
 http://222.86.13.51:9999/rtp/235.254.198.43:1448
 #EXTINF:-1 group-title="卫视频道",青海卫视
@@ -5626,9 +5632,9 @@ http://live.aishang.ctlcdn.com/00000110240063_1/playlist.m3u8?CONTENTID=00000110
 #EXTINF:-1 group-title="卫视频道",青海卫视
 http://[2409:8087:74f0:22::5]:6410/270000001128/9900000042/index.m3u8?channel-id=newtv&livemode=4&Contentid=9900000042
 #EXTINF:-1 group-title="卫视频道",新疆卫视
-rtp://239.3.1.167:8192
-#EXTINF:-1 group-title="卫视频道",新疆卫视
 http://218.84.12.186:8001/hls/main/playlist.m3u8?zxinjd;http://218.84.12.186:8001/hls/main/playlist.m3u8zxinjd
+#EXTINF:-1 group-title="卫视频道",新疆卫视
+rtp://239.3.1.167:8192
 #EXTINF:-1 group-title="卫视频道",新疆卫视
 http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221227011/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7ExAUu61iVvo_xYbANWJhgXw%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND
 #EXTINF:-1 group-title="卫视频道",新疆卫视
@@ -5650,10 +5656,6 @@ http://kkk.888.3116598.xyz/api.php?n=tttt&id=XVshwr&tk=FgM0vQMejxvG
 #EXTINF:-1 group-title="卫视频道",新疆卫视
 http://kkk.888.3116598.xyz/api.php?n=tttt&id=y7PY5s&tk=FgM0vQMejxvG
 #EXTINF:-1 group-title="卫视频道",新疆卫视
-http://ott.mobaibox.com/PLTV/3/224/3221228290/index.m3u8
-#EXTINF:-1 group-title="卫视频道",新疆卫视
-http://[2409:8087:2001:20:2800:0:df6e:eb0b]/wh7f454c46tw993550557_162751766/ott.mobaibox.com/PLTV/3/224/3221228290/index.m3u8?icpid=3&RTS=1668604377&from=40&popid=40&hms_devid=2038&prioritypopid=40&vqe=3
-#EXTINF:-1 group-title="卫视频道",新疆卫视
 http://8.134.101.151/xinjiang
 #EXTINF:-1 group-title="卫视频道",新疆卫视
 http://8.138.7.223/so/tool/live/20261205082241_00021.m3u8
@@ -5663,6 +5665,10 @@ http://8.138.7.223/so/tool/live/20261201173552_00002.m3u8
 http://8.138.7.223/so/tool/live/20261201111421_00017.m3u8
 #EXTINF:-1 group-title="卫视频道",新疆卫视
 http://120.76.248.139/live/bfgd/4200000150.m3u8
+#EXTINF:-1 group-title="卫视频道",新疆卫视
+http://ott.mobaibox.com/PLTV/3/224/3221228290/index.m3u8
+#EXTINF:-1 group-title="卫视频道",新疆卫视
+http://[2409:8087:2001:20:2800:0:df6e:eb0b]/wh7f454c46tw993550557_162751766/ott.mobaibox.com/PLTV/3/224/3221228290/index.m3u8?icpid=3&RTS=1668604377&from=40&popid=40&hms_devid=2038&prioritypopid=40&vqe=3
 #EXTINF:-1 group-title="卫视频道",新疆卫视
 http://222.86.13.51:9999/rtp/235.254.198.47:1464
 #EXTINF:-1 group-title="卫视频道",新疆卫视
@@ -5722,8 +5728,6 @@ http://kkk.888.3116598.xyz/api.php?n=tttt&id=g6VVUA&tk=FgM0vQMejxvG
 #EXTINF:-1 group-title="卫视频道",云南卫视
 http://kkk.888.3116598.xyz/api.php?n=tttt&id=J8SDJe&tk=FgM0vQMejxvG
 #EXTINF:-1 group-title="卫视频道",云南卫视
-http://ott.mobaibox.com/PLTV/3/224/3221227571/index.m3u8
-#EXTINF:-1 group-title="卫视频道",云南卫视
 http://8.134.101.151/yunnan
 #EXTINF:-1 group-title="卫视频道",云南卫视
 http://8.138.7.223/so/tool/live/20261201111421_00008.m3u8
@@ -5731,6 +5735,8 @@ http://8.138.7.223/so/tool/live/20261201111421_00008.m3u8
 http://120.76.248.139/live/bfgd/4200000482.m3u8
 #EXTINF:-1 group-title="卫视频道",云南卫视
 http://120.76.248.139/live/bfgd/4200000115.m3u8
+#EXTINF:-1 group-title="卫视频道",云南卫视
+http://ott.mobaibox.com/PLTV/3/224/3221227571/index.m3u8
 #EXTINF:-1 group-title="卫视频道",云南卫视
 http://222.86.13.51:9999/rtp/235.254.198.25:1376
 #EXTINF:-1 group-title="卫视频道",云南卫视
@@ -5778,9 +5784,9 @@ http://live.aishang.ctlcdn.com/00000110240082_1/playlist.m3u8?CONTENTID=00000110
 #EXTINF:-1 group-title="卫视频道",云南卫视
 http://[2409:8087:74f0:22::7]:6410/270000001128/9900000035/index.m3u8?channel-id=newtv&livemode=4&Contentid=9900000035
 #EXTINF:-1 group-title="卫视频道",西藏卫视
-rtp://239.3.1.166:8188
-#EXTINF:-1 group-title="卫视频道",西藏卫视
 http://112.27.5.218:9901/tsfile/live/0111_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="卫视频道",西藏卫视
+rtp://239.3.1.166:8188
 #EXTINF:-1 group-title="卫视频道",西藏卫视
 http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221227033/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7EdeTB7OZ9G_VNJk5C3t96fQ%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND
 #EXTINF:-1 group-title="卫视频道",西藏卫视
@@ -5796,10 +5802,6 @@ http://kkk.888.3116598.xyz/api.php?n=tttt&id=JvmyFu&tk=FgM0vQMejxvG
 #EXTINF:-1 group-title="卫视频道",西藏卫视
 http://kkk.888.3116598.xyz/api.php?n=tttt&id=aVSmal&tk=FgM0vQMejxvG
 #EXTINF:-1 group-title="卫视频道",西藏卫视
-http://php.jdshipin.com:8880/xztv.php?id=ws
-#EXTINF:-1 group-title="卫视频道",西藏卫视
-http://39.134.67.108/PLTV/88888888/224/3221225951/1.m3u8
-#EXTINF:-1 group-title="卫视频道",西藏卫视
 http://8.134.101.151/xizang
 #EXTINF:-1 group-title="卫视频道",西藏卫视
 http://8.138.7.223/so/tool/live/20261205082241_00022.m3u8
@@ -5809,6 +5811,10 @@ http://8.138.7.223/so/tool/live/20261201173552_00003.m3u8
 http://8.138.7.223/so/tool/live/20261201111421_00016.m3u8
 #EXTINF:-1 group-title="卫视频道",西藏卫视
 http://120.76.248.139/live/bfgd/4200000121.m3u8
+#EXTINF:-1 group-title="卫视频道",西藏卫视
+http://php.jdshipin.com:8880/xztv.php?id=ws
+#EXTINF:-1 group-title="卫视频道",西藏卫视
+http://39.134.67.108/PLTV/88888888/224/3221225951/1.m3u8
 #EXTINF:-1 group-title="卫视频道",西藏卫视
 http://222.86.13.51:9999/rtp/235.254.198.46:1460
 #EXTINF:-1 group-title="卫视频道",西藏卫视
@@ -5930,13 +5936,13 @@ http://106.39.160.155/live.aishang.ctlcdn.com/00000110240280_1/playlist.m3u8?CON
 #EXTINF:-1 group-title="卫视频道",兵团卫视
 http://live.aishang.ctlcdn.com/00000110240280_1/playlist.m3u8?CONTENTID=00000110240280_1&AUTHINFO=FABqh274XDn8fkurD5614t%2B1RvYajgx%2Ba3PxUJe1SMO4OjrtFitM6ZQbSJEFffaD35hOAhZdTXOrK0W8QvBRom%2BXaXZYzB%2FQfYjeYzGgKhP%2Fdo%2BXpr4quVxlkA%2BubKvbU1XwJFRgrbX%2BnTs60JauQUrav8kLj%2FPH8LxkDFpzvkq75UfeY%2FVNDZygRZLw4j%2BXtwhj%2FIuXf1hJAU0X%2BheT7g%3D%3D&USERTOKEN=eHKuwve%2F35NVIR5qsO5XsuB0O2BhR0KR
 #EXTINF:-1 group-title="港·澳·台",凤凰中文
-http://ott.mobaibox.com/PLTV/3/224/3221228527/index.m3u8
-#EXTINF:-1 group-title="港·澳·台",凤凰中文
-http://[2409:8087:2001:20:2800:0:df6e:eb22]/ott.mobaibox.com/PLTV/3/224/3221228527/index.m3u8
-#EXTINF:-1 group-title="港·澳·台",凤凰中文
 http://cc.123.rr.kg/163189/fhzw
 #EXTINF:-1 group-title="港·澳·台",凤凰中文
 http://bobohome.ignorelist.com:20247/fengshows?id=2.m3u8
+#EXTINF:-1 group-title="港·澳·台",凤凰中文
+http://ott.mobaibox.com/PLTV/3/224/3221228527/index.m3u8
+#EXTINF:-1 group-title="港·澳·台",凤凰中文
+http://[2409:8087:2001:20:2800:0:df6e:eb22]/ott.mobaibox.com/PLTV/3/224/3221228527/index.m3u8
 #EXTINF:-1 group-title="港·澳·台",凤凰中文
 http://[2409:8087:2001:20:2800:0:df6e:eb27]/wh7f454c46tw3352677969_1732462333/ott.mobaibox.com/PLTV/3/224/3221228524/index.m3u8?icpid=3&RTS=1668336154&from=40&popid=40&hms_devid=2293&prioritypopid=40&vqe=3
 #EXTINF:-1 group-title="港·澳·台",凤凰中文
@@ -5956,13 +5962,13 @@ http://php.17186.eu.org/phtv/fhzw.m3u8
 #EXTINF:-1 group-title="港·澳·台",凤凰中文
 http://r.jdshipin.com/cCCzW
 #EXTINF:-1 group-title="港·澳·台",凤凰资讯
-http://ott.mobaibox.com/PLTV/3/224/3221228524/index.m3u8
-#EXTINF:-1 group-title="港·澳·台",凤凰资讯
-http://[2409:8087:2001:20:2800:0:df6e:eb19]/ott.mobaibox.com/PLTV/3/224/3221228524/index.m3u8
-#EXTINF:-1 group-title="港·澳·台",凤凰资讯
 http://cc.123.rr.kg/163189/fhzx
 #EXTINF:-1 group-title="港·澳·台",凤凰资讯
 http://bobohome.ignorelist.com:20247/fengshows?id=1.m3u8
+#EXTINF:-1 group-title="港·澳·台",凤凰资讯
+http://ott.mobaibox.com/PLTV/3/224/3221228524/index.m3u8
+#EXTINF:-1 group-title="港·澳·台",凤凰资讯
+http://[2409:8087:2001:20:2800:0:df6e:eb19]/ott.mobaibox.com/PLTV/3/224/3221228524/index.m3u8
 #EXTINF:-1 group-title="港·澳·台",凤凰资讯
 http://[2409:8087:2001:20:2800:0:df6e:eb24]/wh7f454c46tw3553140416_-2021535160/ott.mobaibox.com/PLTV/3/224/3221228527/index.m3u8?icpid=3&RTS=1668336354&from=40&popid=40&hms_devid=2292&prioritypopid=40&vqe=3
 #EXTINF:-1 group-title="港·澳·台",凤凰资讯
@@ -5986,11 +5992,11 @@ http://php.17186.eu.org/phtv/fhzx.m3u8
 #EXTINF:-1 group-title="港·澳·台",凤凰资讯
 http://r.jdshipin.com/0Rp07
 #EXTINF:-1 group-title="港·澳·台",凤凰香港
-http://ott.mobaibox.com/PLTV/3/224/3221228530/index.m3u8
-#EXTINF:-1 group-title="港·澳·台",凤凰香港
 http://cc.123.rr.kg/163189/fhhk
 #EXTINF:-1 group-title="港·澳·台",凤凰香港
 http://bobohome.ignorelist.com:20247/fengshows?id=3.m3u8
+#EXTINF:-1 group-title="港·澳·台",凤凰香港
+http://ott.mobaibox.com/PLTV/3/224/3221228530/index.m3u8
 #EXTINF:-1 group-title="港·澳·台",凤凰香港
 http://[2409:8087:2001:20:2800:0:df6e:eb23]/ott.mobaibox.com/PLTV/1/224/3221228530/1.m3u8
 #EXTINF:-1 group-title="港·澳·台",凤凰香港
@@ -6148,11 +6154,11 @@ http://[2409:8087:1a0b:df::4005]/ottrrs.hl.chinamobile.com/PLTV/88888888/224/322
 #EXTINF:-1 group-title="数字频道",优漫卡通
 http://[2409:8087:5e00:24::1e]:6060/200000001898/460000089800010118/1.m3u8
 #EXTINF:-1 group-title="数字频道",优漫卡通
-http://8.138.7.223/tv/jstv.php?id=ymkt
-#EXTINF:-1 group-title="数字频道",优漫卡通
 http://8.138.7.223/so/tool/live/20261205082215_00012.m3u8
 #EXTINF:-1 group-title="数字频道",优漫卡通
 http://8.134.101.151/ymkt
+#EXTINF:-1 group-title="数字频道",优漫卡通
+http://8.138.7.223/tv/jstv.php?id=ymkt
 #EXTINF:-1 group-title="数字频道",优漫卡通
 http://[2409:8087:7004:20:1000::22]:6610/yinhe/2/ch00000090990000001065/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
 #EXTINF:-1 group-title="数字频道",优漫卡通
@@ -6290,11 +6296,11 @@ http://[2409:8087:5e01:34::22]:6610/ZTE_CMS/00000001000000060000000000000193/ind
 #EXTINF:-1 group-title="地方频道",厦门卫视
 http://kkk.888.3116598.xyz/api.php?n=tttt&id=w6Yl9t&tk=FgM0vQMejxvG
 #EXTINF:-1 group-title="地方频道",厦门卫视
-http://ott.mobaibox.com/PLTV/3/224/3221227604/index.m3u8
-#EXTINF:-1 group-title="地方频道",厦门卫视
 http://8.134.101.151/xiamen
 #EXTINF:-1 group-title="地方频道",厦门卫视
 http://8.138.7.223/so/tool/live/20261201111421_00019.m3u8
+#EXTINF:-1 group-title="地方频道",厦门卫视
+http://ott.mobaibox.com/PLTV/3/224/3221227604/index.m3u8
 #EXTINF:-1 group-title="地方频道",厦门卫视
 http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226219/index.m3u8
 #EXTINF:-1 group-title="地方频道",厦门卫视
@@ -6328,13 +6334,13 @@ http://kkk.888.3116598.xyz/api.php?n=tttt&id=rdOvlL&tk=FgM0vQMejxvG
 #EXTINF:-1 group-title="地方频道",安多卫视
 http://kkk.888.3116598.xyz/api.php?n=tttt&id=wRMQR6&tk=FgM0vQMejxvG
 #EXTINF:-1 group-title="地方频道",安多卫视
-http://stream.qhbtv.com/adws/sd/live.m3u8
-#EXTINF:-1 group-title="地方频道",安多卫视
 http://8.134.101.151/anduo
 #EXTINF:-1 group-title="地方频道",安多卫视
 http://8.138.7.223/so/tool/live/20261205082241_00020.m3u8
 #EXTINF:-1 group-title="地方频道",安多卫视
 http://8.138.7.223/so/tool/live/20261201111421_00023.m3u8
+#EXTINF:-1 group-title="地方频道",安多卫视
+http://stream.qhbtv.com/adws/sd/live.m3u8
 #EXTINF:-1 group-title="地方频道",安多卫视
 http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226228/index.m3u8
 #EXTINF:-1 group-title="地方频道",安多卫视
@@ -6398,12 +6404,6 @@ http://kkk.888.3116598.xyz/api.php?n=tttt&id=NcDMNc&tk=FgM0vQMejxvG
 #EXTINF:-1 group-title="地方频道",三沙卫视
 http://kkk.888.3116598.xyz/api.php?n=tttt&id=AOARP7&tk=FgM0vQMejxvG
 #EXTINF:-1 group-title="地方频道",三沙卫视
-https://srs.ssws.tv/video/sstv-10/index.m3u8
-#EXTINF:-1 group-title="地方频道",三沙卫视
-http://nn.7x9d.cn/地方台8563/海南.php?id=ssws
-#EXTINF:-1 group-title="地方频道",三沙卫视
-http://ott.mobaibox.com/PLTV/3/224/3221228626/index.m3u8
-#EXTINF:-1 group-title="地方频道",三沙卫视
 http://8.134.101.151/sansha
 #EXTINF:-1 group-title="地方频道",三沙卫视
 http://8.138.7.223/so/tool/live/20261205082241_00008.m3u8
@@ -6411,6 +6411,12 @@ http://8.138.7.223/so/tool/live/20261205082241_00008.m3u8
 http://8.138.7.223/so/tool/live/20261201111421_00010.m3u8
 #EXTINF:-1 group-title="地方频道",三沙卫视
 http://bobohome.ignorelist.com:20247/migu?id=961023778
+#EXTINF:-1 group-title="地方频道",三沙卫视
+https://srs.ssws.tv/video/sstv-10/index.m3u8
+#EXTINF:-1 group-title="地方频道",三沙卫视
+http://nn.7x9d.cn/地方台8563/海南.php?id=ssws
+#EXTINF:-1 group-title="地方频道",三沙卫视
+http://ott.mobaibox.com/PLTV/3/224/3221228626/index.m3u8
 #EXTINF:-1 group-title="地方频道",三沙卫视
 https://pullsstv90080111.ssws.tv/live/SSTV20220729.m3u8
 #EXTINF:-1 group-title="地方频道",三沙卫视
@@ -6446,12 +6452,6 @@ http://kkk.888.3116598.xyz/api.php?n=tttt&id=d3B5Sd&tk=FgM0vQMejxvG
 #EXTINF:-1 group-title="地方频道",延边卫视
 http://kkk.888.3116598.xyz/api.php?n=tttt&id=6SryRL&tk=FgM0vQMejxvG
 #EXTINF:-1 group-title="地方频道",延边卫视
-http://live.ybtvyun.com/video/s10006-44f040627ca1/index.m3u8#http://live.ybtvyun.com/video/s10006-44f040627ca1/index.m3u8
-#EXTINF:-1 group-title="地方频道",延边卫视
-http://live.ybtvyun.com/video/s10006-44f040627ca1/index.m3u8
-#EXTINF:-1 group-title="地方频道",延边卫视
-http://live.ybtvyun.com/video/s10016-6f0dfd97912f/index.m3u8
-#EXTINF:-1 group-title="地方频道",延边卫视
 http://8.134.101.151/yanbian
 #EXTINF:-1 group-title="地方频道",延边卫视
 http://8.134.101.151/ybws-1
@@ -6461,6 +6461,12 @@ http://8.138.7.223/so/tool/live/20261205082241_00002.m3u8
 http://8.138.7.223/so/tool/live/20261201111421_00022.m3u8
 #EXTINF:-1 group-title="地方频道",延边卫视
 http://120.76.248.139/live/bfgd/4200000117.m3u8
+#EXTINF:-1 group-title="地方频道",延边卫视
+http://live.ybtvyun.com/video/s10006-44f040627ca1/index.m3u8#http://live.ybtvyun.com/video/s10006-44f040627ca1/index.m3u8
+#EXTINF:-1 group-title="地方频道",延边卫视
+http://live.ybtvyun.com/video/s10006-44f040627ca1/index.m3u8
+#EXTINF:-1 group-title="地方频道",延边卫视
+http://live.ybtvyun.com/video/s10016-6f0dfd97912f/index.m3u8
 #EXTINF:-1 group-title="地方频道",延边卫视
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226516/index.m3u8
 #EXTINF:-1 group-title="地方频道",延边卫视
